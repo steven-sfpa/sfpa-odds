@@ -1,6 +1,6 @@
 {
- "updated": "July 22, 2026",
- "updated_full": "Jul 22, 2026, 12:48 AM",
+ "updated": "July 27, 2026",
+ "updated_full": "Jul 27, 2026, 8:40 PM",
  "season": "SFPA Spring 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "El Farolito Shooters",
@@ -10,7 +10,7 @@
    "team": "Happy Lounge Rawhides",
    "seed": 1,
    "team_elo": 1702,
-   "title": 91.08,
+   "title": 89.36,
    "qf": 100.0,
    "sf": 100.0,
    "final": 100.0,
@@ -22,10 +22,10 @@
    "team": "El Farolito Shooters",
    "seed": 2,
    "team_elo": 1605,
-   "title": 6.39,
+   "title": 10.64,
    "qf": 100.0,
    "sf": 0.0,
-   "final": 59.3,
+   "final": 100.0,
    "top4_fargo": 548.0,
    "season_form": 28.0,
    "pedigree": 0
@@ -34,10 +34,10 @@
    "team": "Bus Stop Flyers",
    "seed": 3,
    "team_elo": 1594,
-   "title": 2.53,
+   "title": 0.0,
    "qf": 100.0,
    "sf": 100.0,
-   "final": 40.7,
+   "final": 0.0,
    "top4_fargo": 550.5,
    "season_form": 3.5,
    "pedigree": 0
@@ -600,8 +600,8 @@
    "b": "Bus Stop Flyers",
    "bs": 3,
    "win": "El Farolito Shooters",
-   "score": "9-8",
-   "played": false
+   "score": "9-4",
+   "played": true
   },
   "grand_final": {
    "a_side": "Happy Lounge Rawhides",
@@ -766,6 +766,28 @@
     "Lower Haight Misfits": 0.0
    },
    "n_locked": 28
+  },
+  {
+   "label": "LB R6 / LBF",
+   "odds": {
+    "Happy Lounge Rawhides": 89.36,
+    "El Farolito Shooters": 10.64,
+    "Bus Stop Flyers": 0.0,
+    "Hall Monitors": 0.0,
+    "Happy HALLers": 0.0,
+    "Pilsner InnDecisives": 0.0,
+    "Pocket Full of Fizz": 0.0,
+    "Marcelo's Hall Stars": 0.0,
+    "Gino & Carlo": 0.0,
+    "Lucky Horseshoe Glue Factory": 0.0,
+    "Friends Crooked Cues": 0.0,
+    "Route 101 Dalmatians": 0.0,
+    "Karl\u2019s Freakin\u2019 Beacon": 0.0,
+    "Temple Holy Smokes": 0.0,
+    "Bus Slop": 0.0,
+    "Lower Haight Misfits": 0.0
+   },
+   "n_locked": 29
   }
  ],
  "pedigree_note": {
@@ -790,13 +812,13 @@
    "team_elo": 1702,
    "fargo": 609.5,
    "form": -10.4,
-   "title": 91.08,
+   "title": 89.36,
    "reach_final": 100.0
   },
   "elfarolito": {
    "form": 28.0,
-   "title": 6.39,
-   "reach_final": 59.3
+   "title": 10.64,
+   "reach_final": 100.0
   },
   "bracket_halves": {
    "top_contenders": [
@@ -810,48 +832,34 @@
     "Bus Stop Flyers"
    ],
    "rawhides_reach_final": 100.0,
-   "elfarolito_reach_final": 59.3,
+   "elfarolito_reach_final": 100.0,
    "pilsner_reach_final": 0.0
   }
  },
  "recap": {
-  "session": "Winners' Bracket Final + Losers' Bracket R5",
-  "week": 345,
+  "session": "Losers' Bracket Final",
+  "week": 346,
   "results": [
    {
-    "key": "WBF",
-    "winner": "Happy Lounge Rawhides",
-    "w_seed": 1,
+    "key": "LBF",
+    "winner": "El Farolito Shooters",
+    "w_seed": 2,
     "loser": "Bus Stop Flyers",
     "l_seed": 3,
     "score": "9-4",
     "upset": false,
     "margin": 5,
-    "loser_eliminated": false,
-    "pred_winner": "Happy Lounge Rawhides",
-    "pred_w_seed": 1,
-    "pred_score": "9-6",
-    "model_miss": false
-   },
-   {
-    "key": "LB5",
-    "winner": "El Farolito Shooters",
-    "w_seed": 2,
-    "loser": "Pocket Full of Fizz",
-    "l_seed": 7,
-    "score": "9-3",
-    "upset": false,
-    "margin": 6,
     "loser_eliminated": true,
     "pred_winner": "El Farolito Shooters",
     "pred_w_seed": 2,
-    "pred_score": "9-6",
+    "pred_score": "9-8",
     "model_miss": false
    }
   ],
   "upsets": [],
   "nailbiters": [],
   "eliminated": [
+   "Bus Stop Flyers",
    "Hall Monitors",
    "Happy HALLers",
    "Pilsner InnDecisives",
@@ -867,10 +875,9 @@
    "Lower Haight Misfits"
   ],
   "article": [
-   "The winners'-bracket final is done, and it wasn't close: Rawhides dropped Bus Stop 9-4, punching a ticket straight to the grand final with the double-elimination cushion every team in this draw has been chasing since the seeds came out. The model had this coming \u2014 Rawhides was already a 79.2% favorite \u2014 but a win this size still moves the number: title odds jump to 91.1%, up 11.9 points from a week ago.",
-   "Look at the box score and the match tells its own story. For Rawhides, Kevin Scheper went a perfect 3-0, while across the table Bus Stop stayed in the fight early \u2014 Wade Hargrove led the way at 2-2. It caught up with them in the end, though: Justin Anderson never got on the board, going 0-3, and the bottom of the lineup is exactly where Rawhides bracket-favorite depth is supposed to show up.",
-   "The undercard carried its own gut-punch. El Farolito eliminated Pocket Fizz 9-3 to end their season, and Otoniel Jimenez went a perfect 3-0. The cruelest detail belongs to the losing side: Albert Yip and Clayton Lapointe were held scoreless, a combined 0-for-6 \u2014 on the night their season ended.",
-   "3 teams remain. Bus Stop drops to the losers'-bracket final to face El Farolito \u2014 the winner of that one earns a single shot at Rawhides, and it comes with the cruelest condition in the sport: a true reset, meaning they have to beat the top seed twice in a row to take the title."
+   "On a night the favorite sat idle, the losers' bracket did its brutal work \u2014 win or go home, no second chances left.",
+   "The night wasn't kind to everyone: Bus Stop all took their second loss and are out, trimming the field to 2.",
+   "The title math barely flinched \u2014 Rawhides remain a commanding 89.4% favorite, with only El Farolito (10.6%) and Bus Stop (0%) offering much resistance from the winners' side. But as long as a former contender is still breathing on the losers' side, the tournament's most dangerous storyline stays alive: someone clawing all the way back from the brink to crash the final."
   ]
  },
  "backtest": {
@@ -937,19 +944,17 @@
  },
  "looking_ahead": [
   {
-   "heading": "El Farolito vs Bus Stop",
-   "tag": "The losers'-bracket final",
+   "heading": "Rawhides vs El Farolito",
+   "tag": "Win or go home",
    "body": [
-    "The one-loss bracket crowns its champion. El Farolito and Bus Stop both have exactly one path left, and it runs through each other first: win this and you earn the right to chase the top seed through a true-reset grand final \u2014 beating them twice in a row, with nothing in the bank. Lose, and the season's over tonight.",
-    "They've actually met once already, and it settled nothing. Back in the regular season, Bus Stop and El Farolito played to an 8-8 tie \u2014 dead level, 8 games apiece \u2014 the one result on the schedule that refused to pick a side. Now, with a season on the line and ties off the table (this is race-to-9, sudden death), somebody finally has to blink.",
-    "Both arrive hot off wins that tell very different stories. El Farolito bulldozed a way here off elimination games; Bus Stop just got run off the winners'-bracket floor by the top seed and now has to prove that loss was a blip, not a trend. The model gives El Farolito 59% for the match \u2014 53% per game, effective Fargo 569 to 553 \u2014 but this bracket has made a habit of ignoring the model."
+    "A quieter but no-less-tense elimination game. Rawhides (the wire-to-wire favorite) meet El Farolito (the 2-seed and the field's hottest regular-season form team), and the model gives Rawhides the edge, but El Farolito are live \u2014 67% for the match on a 56% per-game advantage (effective Fargo 601 to 569). Both teams already carry a loss, so this one is simple: the winner plays on, the loser's playoff is over. But seeds have already meant little in this bracket, and one hot night flips it."
    ]
   }
  ],
  "state_of_play": {
   "heading": "The state of play",
   "body": [
-   "For all the model's confidence in the favorite, this has been the opposite of a chalk tournament. Rawhides have held up their end \u2014 a commanding <b>91.1%</b> to win it \u2014 but everything behind them has been chaos: a #2 seed knocked out early, the six-season Pilsner dynasty gone, a 12-seed Cinderella in Route 101, and a 7-seed in Pocket Fizz that flatly refused to read the seed lines before finally going out. With the field down to <b>3</b>, the two brackets have collapsed into a single storyline: who gets a shot at the top seed, and can they actually take it.",
+   "For all the model's confidence in the favorite, this has been the opposite of a chalk tournament. Rawhides have held up their end \u2014 a commanding <b>89.4%</b> to win it \u2014 but everything behind them has been chaos: a #2 seed knocked out early, the six-season Pilsner dynasty gone, a 12-seed Cinderella in Route 101, and a 7-seed in Pocket Fizz that flatly refused to read the seed lines before finally going out. With the field down to <b>2</b>, the two brackets have collapsed into a single storyline: who gets a shot at the top seed, and can they actually take it.",
    "<b>Rawhides have already done the hard part</b> \u2014 they own the hot seat, won the winners'-bracket final, and now just wait with a Grand Final berth banked, needing to win a game just once more where everyone else needs it twice. Four seasons of history back the number: Rawhides are <b>5-1</b> all-time against Bus Stop and a perfect <b>2-0</b> in the playoffs. Everything else is happening on the one-loss side, where <b>El Farolito</b> and <b>Bus Stop</b> \u2014 the two teams still breathing behind the favorite \u2014 meet in the losers'-bracket final with a single ticket to the reset final on the line.",
    "What keeps it tense even with a heavy favorite is the double-elimination math. Rawhides need just one more win and carry a safety net; whoever survives the losers' bracket has to beat them <i>twice in a row</i> with nothing left in reserve. One win with insurance versus two must-wins with none \u2014 that asymmetry is the whole tournament in a sentence. For the trophy to change hands, somebody's long shot has to hit twice."
   ]
@@ -971,14 +976,6 @@
     "rec": "15-7",
     "pct": 68,
     "tr": 3,
-    "you": false
-   },
-   {
-    "name": "Wade Hargrove",
-    "team": "Bus Stop",
-    "rec": "8-4",
-    "pct": 67,
-    "tr": 0,
     "you": false
    },
    {
@@ -1006,19 +1003,27 @@
     "you": false
    },
    {
-    "name": "Tom Purcell",
-    "team": "Bus Stop",
-    "rec": "9-6",
-    "pct": 60,
-    "tr": 1,
-    "you": false
-   },
-   {
     "name": "Sayda Soto",
     "team": "El Farolito",
     "rec": "4-3",
     "pct": 57,
     "tr": 0,
+    "you": false
+   },
+   {
+    "name": "Joshua Maldonado",
+    "team": "Rawhides",
+    "rec": "6-5",
+    "pct": 55,
+    "tr": 2,
+    "you": false
+   },
+   {
+    "name": "Perez Vallarta",
+    "team": "El Farolito",
+    "rec": "9-8",
+    "pct": 53,
+    "tr": 1,
     "you": false
    }
   ],
@@ -1242,6 +1247,10 @@
   "through_week": 345
  },
  "snapshots": [
+  {
+   "file": "SFPA_CityChampionship_2026-07-27.pdf",
+   "date": "2026-07-27"
+  },
   {
    "file": "SFPA_CityChampionship_2026-07-22.pdf",
    "date": "2026-07-22"
