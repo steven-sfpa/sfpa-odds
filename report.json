@@ -1,6 +1,6 @@
 {
  "updated": "July 27, 2026",
- "updated_full": "Jul 27, 2026, 8:40 PM",
+ "updated_full": "Jul 27, 2026, 8:45 PM",
  "season": "SFPA Spring 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "El Farolito Shooters",
@@ -876,8 +876,8 @@
   ],
   "article": [
    "On a night the favorite sat idle, the losers' bracket did its brutal work \u2014 win or go home, no second chances left.",
-   "The night wasn't kind to everyone: Bus Stop all took their second loss and are out, trimming the field to 2.",
-   "The title math barely flinched \u2014 Rawhides remain a commanding 89.4% favorite, with only El Farolito (10.6%) and Bus Stop (0%) offering much resistance from the winners' side. But as long as a former contender is still breathing on the losers' side, the tournament's most dangerous storyline stays alive: someone clawing all the way back from the brink to crash the final."
+   "The night wasn't kind to everyone: Bus Stop took their second loss and are out, trimming the field to 2.",
+   "The title math barely flinched \u2014 Rawhides remain a commanding 89.4% favorite, with El Farolito (10.6%) the lone team left standing between them and the trophy. The field is down to two: one more win locks it up, one more loss and the last challenger has to do it twice."
   ]
  },
  "backtest": {
@@ -945,9 +945,10 @@
  "looking_ahead": [
   {
    "heading": "Rawhides vs El Farolito",
-   "tag": "Win or go home",
+   "tag": "The reset grand final",
    "body": [
-    "A quieter but no-less-tense elimination game. Rawhides (the wire-to-wire favorite) meet El Farolito (the 2-seed and the field's hottest regular-season form team), and the model gives Rawhides the edge, but El Farolito are live \u2014 67% for the match on a 56% per-game advantage (effective Fargo 601 to 569). Both teams already carry a loss, so this one is simple: the winner plays on, the loser's playoff is over. But seeds have already meant little in this bracket, and one hot night flips it."
+    "The last match of the tournament, and it isn't an even fight by design. Rawhides won the winners' bracket and arrives with the double-elimination cushion intact \u2014 one more win, any way it comes, and the title is theirs. El Farolito clawed all the way back through the one-loss bracket to get here and now faces the reset: they have to beat Rawhides twice in a row, back to back, with zero margin for error. Win game one and force a decider; lose it and the season's over.",
+    "The two clubs haven't crossed paths this bracket, so there's no head-to-head to lean on \u2014 just the numbers. The model makes Rawhides a 67% pick for game one, a 56% edge per game (effective Fargo 601 to 569). But Rawhides only needs to win it once; the rating gap matters less than the fact that El Farolito has to clear it twice."
    ]
   }
  ],
@@ -955,7 +956,7 @@
   "heading": "The state of play",
   "body": [
    "For all the model's confidence in the favorite, this has been the opposite of a chalk tournament. Rawhides have held up their end \u2014 a commanding <b>89.4%</b> to win it \u2014 but everything behind them has been chaos: a #2 seed knocked out early, the six-season Pilsner dynasty gone, a 12-seed Cinderella in Route 101, and a 7-seed in Pocket Fizz that flatly refused to read the seed lines before finally going out. With the field down to <b>2</b>, the two brackets have collapsed into a single storyline: who gets a shot at the top seed, and can they actually take it.",
-   "<b>Rawhides have already done the hard part</b> \u2014 they own the hot seat, won the winners'-bracket final, and now just wait with a Grand Final berth banked, needing to win a game just once more where everyone else needs it twice. Four seasons of history back the number: Rawhides are <b>5-1</b> all-time against Bus Stop and a perfect <b>2-0</b> in the playoffs. Everything else is happening on the one-loss side, where <b>El Farolito</b> and <b>Bus Stop</b> \u2014 the two teams still breathing behind the favorite \u2014 meet in the losers'-bracket final with a single ticket to the reset final on the line.",
+   "<b>Rawhides have already done the hard part</b> \u2014 they own the hot seat, won the winners'-bracket final, and have waited on a Grand Final berth ever since. The wait is over: <b>El Farolito</b> won the losers'-bracket final 9-4 over Bus Stop, eliminating Bus Stop on their second loss and setting the reset final for July 28. Bus Stop was <b>5-1</b> all-time against Rawhides (<b>2-0</b> in the playoffs) before going out \u2014 El Farolito is an unknown quantity by comparison, with no playoff history against the top seed this bracket. The stakes are unchanged either way: Rawhides need to win a game just once more, El Farolito needs it twice.",
    "What keeps it tense even with a heavy favorite is the double-elimination math. Rawhides need just one more win and carry a safety net; whoever survives the losers' bracket has to beat them <i>twice in a row</i> with nothing left in reserve. One win with insurance versus two must-wins with none \u2014 that asymmetry is the whole tournament in a sentence. For the trophy to change hands, somebody's long shot has to hit twice."
   ]
  },
