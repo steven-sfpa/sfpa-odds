@@ -1,6 +1,6 @@
 {
  "updated": "July 29, 2026",
- "updated_full": "Jul 29, 2026, 1:24 AM",
+ "updated_full": "Jul 29, 2026, 1:25 AM",
  "season": "SFPA Spring 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "El Farolito Shooters",
@@ -896,7 +896,18 @@
    "Temple Holy Smokes",
    "Bus Slop",
    "Lower Haight Misfits"
-  ]
+  ],
+  "article": [
+   "It's over. Rawhides are your City Champions \u2014 a 9-5 win over El Farolito that never really let the challenger breathe.",
+   "That's <b>5 straight</b> City Championships for Rawhides, a run stretching back to Spring 2024 \u2014 nobody else in the league has won one since. This was a one-game sweep, the <b>3rd</b> such sweep in that five-title run, which means the grand final reset \u2014 the part of this format designed to give the challenger a puncher's chance \u2014 never even got the chance to bite. It's called a dynasty for a reason.",
+   "The individual story of the night belongs to <b>Steven Waldon</b>, who went <b>2-1</b> with two table runs. Both of those wins came at exactly the moments Rawhides needed them: the first blanked any hope of an early comeback, and the second landed right after El Farolito had clawed back within striking distance \u2014 a statement rack that put the momentum right back where it started and took the air out of the room. Zoom out and it's not even the first time this postseason: <b>4 table runs</b> total across 3 different series-defining matches, and not one losing week the whole way through. Whenever a Rawhides round absolutely had to be closed out, the ball kept ending up on his table.",
+   "Mike Maxwell was the other half of the story, going a perfect <b>4-0</b> \u2014 including the very last rack of the tournament, the one that actually clinched it. And that perfect night is the punchline to a much bigger story: through the first four rounds of these playoffs Mike Maxwell was scuffling, <b>1-3</b> (25%) \u2014 the kind of number that gets a player quietly written off. A pre-final scouting look at this roster flagged him as the pressure point, the one guy whose numbers said he'd fade when it mattered most. Instead: <b>5-2</b> (71%) across the winners'-bracket final and the Grand Final, capped by tonight's shutout \u2014 the exact match the scouting report said to attack him in.",
+   "Jose Oliva and Oscar Samayoa's tournament is the mirror image, and it's the real story of why El Farolito came up short. Both were sensational in the losers'-bracket final one round ago \u2014 a combined stretch of near-perfect pool that carried El Farolito all the way to this match. Then the lights got brighter and the number flipped: quiet nights in the one match that counted the most, Jose Oliva included. One of tonight's two table runs went straight through him. Flashes of brilliance are only worth the round they happen in.",
+   "Not every arc on the runner-up's side bent the right way, either: <b>Daniel Rosillo</b> went from 3-4 (43%) in the early rounds to 1-4 (20%) down the stretch \u2014 the kind of cooling-off that costs a team a game here and there all postseason, and eventually costs it the whole thing.",
+   "Whatever the individual arcs, El Farolito earned this stage: a QF upset loss back in the winners' bracket that would have ended a lesser team's season, then five straight win-or-go-home matches on the one-loss side just to get a single shot at the top seed. Tonight, Otoniel Jimenez went 2-1 and kept scratching for an opening \u2014 but there just weren't enough racks to make up.",
+   "That's the whole shape of a double-elimination bracket in one tournament: built to give a hot challenger a puncher's chance, and it very nearly worked \u2014 six rounds of losers'-bracket attrition, a Cinderella run, a six-season dynasty knocked out early, a QF upset survived and avenged all the way to the final. In the end the team that looked like the best side in the room back at seeding is still the best side in the room. Congratulations to Rawhides \u2014 2026 Spring City Champions."
+  ],
+  "heading": "It's Called a Dynasty for a Reason"
  },
  "backtest": {
   "accuracy": 76.5,
