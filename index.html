@@ -187,11 +187,15 @@ function render(d){
    +'<div class="chartbox"><canvas id="tsChart" role="img" aria-label="Title odds over time line chart"></canvas></div>'
    + (d.timeseries.length<=1 ? '<p class="small">Only the seeded starting point exists so far — the playoffs haven\'t begun. Lines will appear here as results come in.</p>' : '');
 
-  /* PROJECTED BRACKET */
-  var S_bracket='<section id="bracket"><h2>Projected bracket</h2>'
-   +'<p>The single most-likely path through the 16-team double-elimination bracket. Lose on the A-side (winners\') and you drop to the B-side (losers\'); a second loss ends your run. The B-side survivor must beat the A-side finalist twice in the grand final.</p>'
+  /* BRACKET — heading/caption flip once the tournament is actually decided (report.json['tournament_complete']) */
+  var S_bracket='<section id="bracket"><h2>'+(d.tournament_complete?'The final bracket':'Projected bracket')+'</h2>'
+   +(d.tournament_complete
+     ? '<p>The full 16-team double-elimination path, as it actually played out. Lose on the A-side (winners\') and you drop to the B-side (losers\'); a second loss ends your run. The B-side survivor had to beat the A-side finalist twice in the grand final to take it.</p>'
+     : '<p>The single most-likely path through the 16-team double-elimination bracket. Lose on the A-side (winners\') and you drop to the B-side (losers\'); a second loss ends your run. The B-side survivor must beat the A-side finalist twice in the grand final.</p>')
    + '<div id="bracketSvg" class="bracket-scroll" style="min-width:0"></div>'
-   +'<p class="small">This is one most-likely tournament out of 60,000 simulated. The title odds come from all of them — so a team\'s odds and its place in this single bracket can differ.</p></section>';
+   +(d.tournament_complete
+     ? '<p class="small">Every match below is a real result — nothing projected or simulated.</p></section>'
+     : '<p class="small">This is one most-likely tournament out of 60,000 simulated. The title odds come from all of them — so a team\'s odds and its place in this single bracket can differ.</p></section>');
 
   /* THE STATE OF PLAY — big-picture synthesis (data/build_state.py) */
   var sop=d.state_of_play, S_state='';
