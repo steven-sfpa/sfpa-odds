@@ -164,7 +164,7 @@ function render(d){
         +rc.eliminated.map(function(t){return esc(short(t));}).join(', ')
         +' <span style="color:#8a8f98">(second loss — out of the double-elimination bracket)</span></p>'
       : '';
-    S_recap='<section id="recap"><h2>Last round\'s results: '+esc(rc.session)+'</h2>'+article
+    S_recap='<section id="recap"><h2>'+(rc.heading?esc(rc.heading):('Last round\'s results: '+esc(rc.session)))+'</h2>'+article
      +'<table style="margin-top:14px"><thead><tr><th>Result</th><th class="num hide-sm">Model predicted</th><th class="num">Actual</th></tr></thead><tbody>'+rr+'</tbody></table>'
      +elimLine
      +'<p class="small">Model-predicted score (favorite &amp; expected margin) vs. the actual result. ⚡ marks a match the model\'s pick lost; winner\'s game count shown first.</p></section>';
