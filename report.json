@@ -1,16 +1,16 @@
 {
- "updated": "July 27, 2026",
- "updated_full": "Jul 27, 2026, 8:54 PM",
+ "updated": "July 29, 2026",
+ "updated_full": "Jul 29, 2026, 1:11 AM",
  "season": "SFPA Spring 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "El Farolito Shooters",
- "gf_score": "9-7",
+ "gf_score": "9-5",
  "teams": [
   {
    "team": "Happy Lounge Rawhides",
    "seed": 1,
    "team_elo": 1702,
-   "title": 89.36,
+   "title": 100.0,
    "qf": 100.0,
    "sf": 100.0,
    "final": 100.0,
@@ -22,7 +22,7 @@
    "team": "El Farolito Shooters",
    "seed": 2,
    "team_elo": 1605,
-   "title": 10.64,
+   "title": 0.0,
    "qf": 100.0,
    "sf": 0.0,
    "final": 100.0,
@@ -609,7 +609,7 @@
    "b_side": "El Farolito Shooters",
    "b_seed": 2,
    "champion": "Happy Lounge Rawhides",
-   "score": "9-7"
+   "score": "9-5"
   }
  },
  "timeseries": [
@@ -788,6 +788,28 @@
     "Lower Haight Misfits": 0.0
    },
    "n_locked": 29
+  },
+  {
+   "label": "CC Final",
+   "odds": {
+    "Happy Lounge Rawhides": 100.0,
+    "El Farolito Shooters": 0.0,
+    "Bus Stop Flyers": 0.0,
+    "Hall Monitors": 0.0,
+    "Happy HALLers": 0.0,
+    "Pilsner InnDecisives": 0.0,
+    "Pocket Full of Fizz": 0.0,
+    "Marcelo's Hall Stars": 0.0,
+    "Gino & Carlo": 0.0,
+    "Lucky Horseshoe Glue Factory": 0.0,
+    "Friends Crooked Cues": 0.0,
+    "Route 101 Dalmatians": 0.0,
+    "Karl\u2019s Freakin\u2019 Beacon": 0.0,
+    "Temple Holy Smokes": 0.0,
+    "Bus Slop": 0.0,
+    "Lower Haight Misfits": 0.0
+   },
+   "n_locked": 30
   }
  ],
  "pedigree_note": {
@@ -812,12 +834,12 @@
    "team_elo": 1702,
    "fargo": 609.5,
    "form": -10.4,
-   "title": 89.36,
+   "title": 100.0,
    "reach_final": 100.0
   },
   "elfarolito": {
    "form": 28.0,
-   "title": 10.64,
+   "title": 0.0,
    "reach_final": 100.0
   },
   "bracket_halves": {
@@ -837,28 +859,29 @@
   }
  },
  "recap": {
-  "session": "Losers' Bracket Final",
-  "week": 346,
+  "session": "Grand Final, Game 1 (reset final)",
+  "week": 347,
   "results": [
    {
-    "key": "LBF",
-    "winner": "El Farolito Shooters",
-    "w_seed": 2,
-    "loser": "Bus Stop Flyers",
-    "l_seed": 3,
-    "score": "9-4",
+    "key": "GF1",
+    "winner": "Happy Lounge Rawhides",
+    "w_seed": 1,
+    "loser": "El Farolito Shooters",
+    "l_seed": 2,
+    "score": "9-5",
     "upset": false,
-    "margin": 5,
+    "margin": 4,
     "loser_eliminated": true,
-    "pred_winner": "El Farolito Shooters",
-    "pred_w_seed": 2,
-    "pred_score": "9-8",
+    "pred_winner": "Happy Lounge Rawhides",
+    "pred_w_seed": 1,
+    "pred_score": "9-7",
     "model_miss": false
    }
   ],
   "upsets": [],
   "nailbiters": [],
   "eliminated": [
+   "El Farolito Shooters",
    "Bus Stop Flyers",
    "Hall Monitors",
    "Happy HALLers",
@@ -875,9 +898,12 @@
    "Lower Haight Misfits"
   ],
   "article": [
-   "On a night the favorite sat idle, the losers' bracket did its brutal work \u2014 win or go home, no second chances left.",
-   "The night wasn't kind to everyone: Bus Stop took their second loss and are out, trimming the field to 2.",
-   "The title math barely flinched \u2014 Rawhides remain a commanding 89.4% favorite, with El Farolito (10.6%) the lone team left standing between them and the trophy. The field is down to two: one more win locks it up, one more loss and the last challenger has to do it twice."
+   "It's over. Rawhides are your City Champions \u2014 a 9-5 win over El Farolito that never really let the challenger breathe.",
+   "That's <b>5 straight</b> City Championships for Rawhides, a run stretching back to Spring 2024 \u2014 nobody else in the league has won one since. This was a one-game sweep, the <b>3rd</b> such sweep in that five-title run, which means the grand final reset \u2014 the part of this format designed to give the challenger a puncher's chance \u2014 never even got the chance to bite.",
+   "The individual story of the night belongs to <b>Steven Waldon</b>, who went <b>2-1</b> with two table runs. Both of those wins came at exactly the moments Rawhides needed them: the first blanked any hope of an early comeback, and the second landed right after El Farolito had clawed back within striking distance \u2014 a statement rack that put the momentum right back where it started and took the air out of the room.",
+   "Mike Maxwell was the other half of the story, going a perfect <b>4-0</b> \u2014 including the very last rack of the tournament, the one that actually clinched it.",
+   "El Farolito didn't fold \u2014 Otoniel Jimenez went 2-1 and kept scratching for an opening all night \u2014 but there just weren't enough racks to make up. A hot regular season and a genuine playoff run ends one match short of forcing a decider.",
+   "Sixteen teams, six rounds of losers'-bracket attrition, a Cinderella run, a six-season dynasty knocked out early, and in the end the team that looked like the best side in the room back at seeding kept being the best side in the room. Congratulations to Rawhides \u2014 2026 Spring City Champions."
   ]
  },
  "backtest": {
@@ -942,57 +968,31 @@
    }
   ]
  },
- "looking_ahead": [
-  {
-   "heading": "Rawhides vs El Farolito",
-   "tag": "The reset grand final",
-   "body": [
-    "The last match of the tournament, and it isn't an even fight by design. Rawhides won the winners' bracket and arrives with the double-elimination cushion intact \u2014 one more win, any way it comes, and the title is theirs. El Farolito clawed all the way back through the one-loss bracket to get here and now faces the reset: they have to beat Rawhides twice in a row, back to back, with zero margin for error. Win game one and force a decider; lose it and the season's over.",
-    "The two clubs haven't crossed paths this bracket, so there's no head-to-head to lean on \u2014 just the numbers. The model makes Rawhides a 67% pick for game one, a 56% edge per game (effective Fargo 601 to 569). But Rawhides only needs to win it once; the rating gap matters less than the fact that El Farolito has to clear it twice."
-   ]
-  }
- ],
+ "looking_ahead": [],
  "state_of_play": {
   "heading": "The state of play",
   "body": [
-   "For all the model's confidence in the favorite, this has been the opposite of a chalk tournament. Rawhides have held up their end \u2014 a commanding <b>89.4%</b> to win it \u2014 but everything behind them has been chaos: a #2 seed knocked out early, the six-season Pilsner dynasty gone, a 12-seed Cinderella in Route 101, and a 7-seed in Pocket Fizz that flatly refused to read the seed lines before finally going out. With the field down to <b>2</b>, the two brackets have collapsed into a single storyline: who gets a shot at the top seed, and can they actually take it.",
-   "<b>Rawhides have already done the hard part</b> \u2014 they own the hot seat, won the winners'-bracket final, and have waited on a Grand Final berth ever since. The wait is over: <b>El Farolito</b> won the losers'-bracket final 9-4 over Bus Stop, eliminating Bus Stop on their second loss and setting the reset final for July 28. Bus Stop was <b>6-1</b> all-time against Rawhides (<b>3-0</b> in the playoffs) before going out \u2014 El Farolito is an unknown quantity by comparison, with no playoff history against the top seed this bracket. The stakes are unchanged either way: Rawhides need to win a game just once more, El Farolito needs it twice.",
-   "What keeps it tense even with a heavy favorite is the double-elimination math. Rawhides need just one more win and carry a safety net; whoever survives the losers' bracket has to beat them <i>twice in a row</i> with nothing left in reserve. One win with insurance versus two must-wins with none \u2014 that asymmetry is the whole tournament in a sentence. For the trophy to change hands, somebody's long shot has to hit twice."
+   "The tournament is over. <b>Rawhides</b> are the 2026 Spring City Champions, closing out a 16-team field that spent six weeks trying to find someone who could beat them twice \u2014 their <b>5</b>th straight, a run dating back to Spring 2024. Along the way the bracket chewed through a six-season dynasty, a 12-seed Cinderella, and a 7-seed giant-killer \u2014 and it was <b>El Farolito</b>, the 2-seed, who did the surviving, clawing all the way back from an early losers'-bracket detour to earn one shot at the top seed in the reset final.",
+   "The double-elimination format did exactly what it's designed to do: give the field a puncher's chance, then ask the challenger to prove it wasn't a fluke by winning twice in a row with nothing in reserve. El Farolito never got that second chance to prove anything \u2014 the top seed closed it out in game one."
   ]
  },
  "player_watch": {
-  "lead": "The bracket is a team game, but somebody has to make the balls. A look at who's carrying the load for the teams still standing \u2014 the players quietly (and not so quietly) winning their matches within the match. Covers only the three teams still alive (Rawhides, Bus Stop, El Farolito); eliminated teams' players are no longer tracked here.",
+  "lead": "The bracket is a team game, but somebody has to make the balls. A final look at who carried the load for the two finalists \u2014 the players who quietly (and not so quietly) won their matches within the match, all the way to the championship. Covers the two finalists (El Farolito, Rawhides).",
   "leaders": [
    {
     "name": "Steven Waldon",
     "team": "Rawhides",
-    "rec": "9-2",
-    "pct": 82,
-    "tr": 2,
+    "rec": "11-3",
+    "pct": 79,
+    "tr": 4,
     "you": true
    },
    {
     "name": "Otoniel Jimenez",
     "team": "El Farolito",
-    "rec": "15-7",
-    "pct": 68,
+    "rec": "18-10",
+    "pct": 64,
     "tr": 3,
-    "you": false
-   },
-   {
-    "name": "Kevin Scheper",
-    "team": "Rawhides",
-    "rec": "9-5",
-    "pct": 64,
-    "tr": 0,
-    "you": false
-   },
-   {
-    "name": "Jose Oliva",
-    "team": "El Farolito",
-    "rec": "9-5",
-    "pct": 64,
-    "tr": 0,
     "you": false
    },
    {
@@ -1004,6 +1004,30 @@
     "you": false
    },
    {
+    "name": "Jose Oliva",
+    "team": "El Farolito",
+    "rec": "12-7",
+    "pct": 63,
+    "tr": 0,
+    "you": false
+   },
+   {
+    "name": "Oscar Samayoa",
+    "team": "El Farolito",
+    "rec": "8-5",
+    "pct": 62,
+    "tr": 0,
+    "you": false
+   },
+   {
+    "name": "Kevin Scheper",
+    "team": "Rawhides",
+    "rec": "10-7",
+    "pct": 59,
+    "tr": 0,
+    "you": false
+   },
+   {
     "name": "Sayda Soto",
     "team": "El Farolito",
     "rec": "4-3",
@@ -1012,100 +1036,66 @@
     "you": false
    },
    {
-    "name": "Joshua Maldonado",
-    "team": "Rawhides",
-    "rec": "6-5",
-    "pct": 55,
-    "tr": 2,
-    "you": false
-   },
-   {
     "name": "Perez Vallarta",
     "team": "El Farolito",
-    "rec": "9-8",
-    "pct": 53,
-    "tr": 1,
+    "rec": "12-10",
+    "pct": 55,
+    "tr": 2,
     "you": false
    }
   ],
   "hot": [
    {
-    "name": "Otoniel Jimenez",
-    "team": "El Farolito",
-    "rec": "3-0",
-    "tr": 0
-   },
-   {
-    "name": "Kevin Scheper",
+    "name": "Mike Maxwell",
     "team": "Rawhides",
-    "rec": "3-0",
+    "rec": "4-0",
     "tr": 0
    }
   ],
   "featured": {
    "name": "Steven Waldon",
    "team": "Rawhides",
-   "rec": "9-2",
-   "pct": 82,
-   "tr": 2,
+   "rec": "11-3",
+   "pct": 79,
+   "tr": 4,
    "wk": "2-1",
    "is_waldon": true,
-   "blurb": "No one has been better with the season on the line. Steven Waldon has gone <b>9-2</b> in the playoffs \u2014 a <b>82%</b> win rate, the best of any regular still standing. The winners'-bracket final was the first time all playoffs he's actually lost a rack in a match he still won \u2014 Bus Stop's Wade Hargrove caught him in the opener \u2014 but Waldon answered by running the table to beat Justin Anderson and closing it out again over Tom Purcell, going <b>2-1</b> as Rawhides put Bus Stop away 9-4 and walked into the grand final. That's the Waldon pattern: even his rare off-night still ends in a win. If the grand final ever comes down to a single deciding game, he's exactly who the Rawhides want stepping to the table."
+   "blurb": "No one was better all playoffs long. Steven Waldon closes it out at <b>11-3</b> \u2014 a <b>79%</b> win rate, the best of any regular in the field. He closed the Grand Final <b>2-1</b> with two table runs to help finish the job. That's the Waldon pattern all playoffs: even his rare off-night still ended in a win."
   },
-  "through_week": 345,
+  "through_week": 347,
   "scope": "active_teams_only"
  },
  "fargo_performance": {
-  "explainer": "A performance rating answers a different question than a win-loss record: <i>how good did you actually play?</i> We take every individual game a player played this playoff run, look up each opponent's Fargo, and solve for the rating at which their win total is exactly what you'd expect. Beat a 500-rated player at a 4-2 clip and you performed like a 600. It rewards beating strong opponents and doesn't punish anyone for a tough draw \u2014 the ultimate opponent-adjusted scoreboard. Covers only the three teams still alive; eliminated teams' players are no longer tracked here.",
+  "explainer": "A performance rating answers a different question than a win-loss record: <i>how good did you actually play?</i> We take every individual game a player played this playoff run, look up each opponent's Fargo, and solve for the rating at which their win total is exactly what you'd expect. Beat a 500-rated player at a 4-2 clip and you performed like a 600. It rewards beating strong opponents and doesn't punish anyone for a tough draw \u2014 the ultimate opponent-adjusted scoreboard. Covers the two Grand Final finalists (El Farolito, Rawhides), start to finish.",
   "leaders": [
    {
     "name": "Steven Waldon",
     "team": "Rawhides",
-    "rec": "9-2",
-    "avg_opp": 541,
+    "rec": "11-3",
+    "avg_opp": 537,
     "fargo": 604,
-    "perf": 761,
-    "delta": 157,
+    "perf": 724,
+    "delta": 120,
     "you": true
    },
    {
-    "name": "Wade Hargrove",
-    "team": "Bus Stop",
-    "rec": "8-4",
-    "avg_opp": 542,
-    "fargo": 552,
-    "perf": 650,
-    "delta": 98,
+    "name": "Jose Oliva",
+    "team": "El Farolito",
+    "rec": "12-7",
+    "avg_opp": 530,
+    "fargo": 509,
+    "perf": 608,
+    "delta": 99,
     "you": false
    },
    {
     "name": "Otoniel Jimenez",
     "team": "El Farolito",
-    "rec": "15-7",
-    "avg_opp": 502,
+    "rec": "18-10",
+    "avg_opp": 520,
     "fargo": 627,
-    "perf": 618,
-    "delta": -9,
-    "you": false
-   },
-   {
-    "name": "Kevin Scheper",
-    "team": "Rawhides",
-    "rec": "9-5",
-    "avg_opp": 516,
-    "fargo": 602,
-    "perf": 607,
-    "delta": 5,
-    "you": false
-   },
-   {
-    "name": "Jose Oliva",
-    "team": "El Farolito",
-    "rec": "9-5",
-    "avg_opp": 518,
-    "fargo": 509,
-    "perf": 606,
-    "delta": 97,
+    "perf": 605,
+    "delta": -22,
     "you": false
    },
    {
@@ -1119,16 +1109,6 @@
     "you": false
    },
    {
-    "name": "Tom Purcell",
-    "team": "Bus Stop",
-    "rec": "9-6",
-    "avg_opp": 524,
-    "fargo": 515,
-    "perf": 586,
-    "delta": 71,
-    "you": false
-   },
-   {
     "name": "Juan Cortes",
     "team": "El Farolito",
     "rec": "3-2",
@@ -1139,33 +1119,53 @@
     "you": false
    },
    {
-    "name": "Joshua Maldonado",
+    "name": "Oscar Samayoa",
+    "team": "El Farolito",
+    "rec": "8-5",
+    "avg_opp": 511,
+    "fargo": 519,
+    "perf": 581,
+    "delta": 62,
+    "you": false
+   },
+   {
+    "name": "Kevin Scheper",
+    "team": "Rawhides",
+    "rec": "10-7",
+    "avg_opp": 522,
+    "fargo": 602,
+    "perf": 574,
+    "delta": -28,
+    "you": false
+   },
+   {
+    "name": "Mike Maxwell",
     "team": "Rawhides",
     "rec": "6-5",
-    "avg_opp": 508,
-    "fargo": 591,
-    "perf": 537,
-    "delta": -54,
+    "avg_opp": 535,
+    "fargo": 641,
+    "perf": 561,
+    "delta": -80,
     "you": false
    },
    {
     "name": "Perez Vallarta",
     "team": "El Farolito",
-    "rec": "9-8",
-    "avg_opp": 507,
+    "rec": "12-10",
+    "avg_opp": 524,
     "fargo": 537,
-    "perf": 528,
-    "delta": -9,
+    "perf": 550,
+    "delta": 13,
     "you": false
    },
    {
-    "name": "Rene Loria",
-    "team": "Bus Stop",
-    "rec": "8-8",
-    "avg_opp": 524,
-    "fargo": 576,
-    "perf": 525,
-    "delta": -51,
+    "name": "Joshua Maldonado",
+    "team": "Rawhides",
+    "rec": "8-7",
+    "avg_opp": 519,
+    "fargo": 591,
+    "perf": 538,
+    "delta": -53,
     "you": false
    },
    {
@@ -1189,65 +1189,29 @@
     "you": false
    },
    {
-    "name": "Oscar Samayoa",
-    "team": "El Farolito",
-    "rec": "3-2",
-    "avg_opp": 401,
-    "fargo": 519,
-    "perf": 464,
-    "delta": -55,
-    "you": false
-   },
-   {
-    "name": "Justin Anderson",
-    "team": "Bus Stop",
-    "rec": "4-7",
-    "avg_opp": 537,
-    "fargo": 498,
-    "perf": 453,
-    "delta": -45,
-    "you": false
-   },
-   {
     "name": "Daniel Rosillo",
     "team": "El Farolito",
-    "rec": "4-7",
-    "avg_opp": 513,
+    "rec": "4-10",
+    "avg_opp": 533,
     "fargo": 504,
-    "perf": 429,
-    "delta": -75,
-    "you": false
-   },
-   {
-    "name": "Mike Maxwell",
-    "team": "Rawhides",
-    "rec": "2-5",
-    "avg_opp": 528,
-    "fargo": 641,
-    "perf": 393,
-    "delta": -248,
-    "you": false
-   },
-   {
-    "name": "Martin Barron",
-    "team": "Bus Stop",
-    "rec": "1-5",
-    "avg_opp": 464,
-    "fargo": 507,
-    "perf": 224,
-    "delta": -283,
+    "perf": 398,
+    "delta": -106,
     "you": false
    }
   ],
   "featured": {
    "name": "Steven Waldon",
    "team": "Rawhides",
-   "perf": 761,
-   "blurb": "And nobody in the tournament has played at a higher level than <b>Steven Waldon</b>. Against playoff competition averaging <b>541</b> Fargo, his <b>9-2</b> run computes to a <b>761 performance rating</b> \u2014 a staggering <b>+157 over his own 604 rating</b>, and the single highest performance mark of anyone in the field (the next-best is 650). Put plainly: a 604-rated player has spent the playoffs playing like a 800. That's not a hot streak against soft competition \u2014 his opponents averaged 541 \u2014 it's the best pool anyone in this City Championship has played."
+   "perf": 724,
+   "blurb": "And nobody in the tournament has played at a higher level than <b>Steven Waldon</b>. Against playoff competition averaging <b>537</b> Fargo, his <b>11-3</b> run computes to a <b>724 performance rating</b> \u2014 a staggering <b>+120 over his own 604 rating</b>, and the single highest performance mark of anyone in the field (the next-best is 608). Put plainly: a 604-rated player has spent the playoffs playing like a 700. That's not a hot streak against soft competition \u2014 his opponents averaged 537 \u2014 it's the best pool anyone in this City Championship has played."
   },
-  "through_week": 345
+  "through_week": 347
  },
  "snapshots": [
+  {
+   "file": "SFPA_CityChampionship_2026-07-29.pdf",
+   "date": "2026-07-29"
+  },
   {
    "file": "SFPA_CityChampionship_2026-07-27.pdf",
    "date": "2026-07-27"
