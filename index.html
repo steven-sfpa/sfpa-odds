@@ -220,7 +220,7 @@ function render(d){
         +'<td class="num">'+p.pct+'%</td><td class="num hide-sm">'+(p.tr?('🎱 '+p.tr):'—')+'</td></tr>';
     }).join('');
     S_standouts+='<table style="margin-top:6px"><thead><tr><th>Player</th><th>Team</th><th class="num">Playoff W-L</th><th class="num">Win %</th><th class="num hide-sm">Table runs</th></tr></thead><tbody>'+lr+'</tbody></table>'
-      +'<p class="small">Individual game record across the City Championship playoff weeks, for players on teams still alive (minimum 6 games). Table runs = racks won from the break without the opponent getting to the table.</p>';
+      +'<p class="small">Individual game record across the City Championship playoffs'+(d.tournament_complete?', for the two Grand Final finalists':', for teams still alive')+' (minimum 6 games). Table runs = racks won from the break without the opponent getting to the table.</p>';
     if(pw.hot && pw.hot.length){
       S_standouts+='<p><b>Hottest hands this week:</b> '+pw.hot.map(function(x){return '<b>'+esc(x.name)+'</b> ('+esc(x.team)+') '+esc(x.rec)+(x.tr?' 🎱':'');}).join(', ')+'.</p>';
     }
@@ -244,7 +244,7 @@ function render(d){
         +'<td class="num"><b>'+p.perf+'</b></td><td class="num" style="color:'+dc+'">'+ds+'</td></tr>';
     }).join('');
     S_performance+='<table style="margin-top:6px"><thead><tr><th>Player</th><th>Team</th><th class="num">W-L</th><th class="num hide-sm">Avg opp</th><th class="num hide-sm">Fargo</th><th class="num">Performance</th><th class="num">vs rating</th></tr></thead><tbody>'+fr2+'</tbody></table>'
-      +'<p class="small">Performance = the Fargo level a player performed at across the playoffs, from opponent-weighted results (players on teams still alive, min 6 games). "vs rating" is performance minus their own Fargo — green means they played above their number.</p></section>';
+      +'<p class="small">Performance = the Fargo level a player performed at across the playoffs, from opponent-weighted results ('+(d.tournament_complete?'the two Grand Final finalists':'teams still alive')+', min 6 games). "vs rating" is performance minus their own Fargo — green means they played above their number.</p></section>';
   }
 
   /* ===== assemble in reading order: chart, bracket, last round's results, looking ahead, standouts, performance, odds-over-time, full table ===== */
