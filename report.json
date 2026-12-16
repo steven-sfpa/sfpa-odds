@@ -1,6 +1,6 @@
 {
  "updated": "December 16, 2026",
- "updated_full": "Dec 16, 2026, 4:41 PM",
+ "updated_full": "Dec 16, 2026, 2:03 PM",
  "season": "SFPA Fall 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "Temple Holy Smokes",
@@ -11,7 +11,7 @@
    "team": "Happy Lounge Rawhides",
    "seed": 1,
    "team_elo": 1734,
-   "title": 63.73,
+   "title": 63.92,
    "qf": 98.4,
    "sf": 96.2,
    "final": 86.2,
@@ -23,10 +23,10 @@
    "team": "Temple Holy Smokes",
    "seed": 3,
    "team_elo": 1701,
-   "title": 25.94,
+   "title": 25.7,
    "qf": 94.7,
-   "sf": 74.1,
-   "final": 61.9,
+   "sf": 73.7,
+   "final": 61.7,
    "top4_fargo": 591.0,
    "season_form": 18.9,
    "pedigree": 0
@@ -37,8 +37,8 @@
    "team_elo": 1643,
    "title": 5.95,
    "qf": 84.3,
-   "sf": 56.4,
-   "final": 24.5,
+   "sf": 56.7,
+   "final": 24.7,
    "top4_fargo": 568.2,
    "season_form": 10.8,
    "pedigree": 0
@@ -47,10 +47,10 @@
    "team": "GDL Reserve Pool Sharks",
    "seed": 6,
    "team_elo": 1601,
-   "title": 1.46,
-   "qf": 88.5,
-   "sf": 24.1,
-   "final": 9.1,
+   "title": 1.57,
+   "qf": 88.6,
+   "sf": 24.5,
+   "final": 9.2,
    "top4_fargo": 551.0,
    "season_form": 5.7,
    "pedigree": 0
@@ -59,34 +59,34 @@
    "team": "Bus Stop Flyers",
    "seed": 7,
    "team_elo": 1593,
-   "title": 1.36,
-   "qf": 87.7,
-   "sf": 37.5,
-   "final": 8.5,
+   "title": 1.25,
+   "qf": 87.5,
+   "sf": 37.1,
+   "final": 8.4,
    "top4_fargo": 553.8,
    "season_form": -2.9,
    "pedigree": 0
   },
   {
    "team": "Pilsner InnDecisives",
-   "seed": 5,
+   "seed": 4,
    "team_elo": 1577,
-   "title": 0.9,
-   "qf": 68.8,
-   "sf": 41.3,
-   "final": 5.1,
+   "title": 1.05,
+   "qf": 84.0,
+   "sf": 49.6,
+   "final": 6.0,
    "top4_fargo": 537.5,
    "season_form": 7.5,
    "pedigree": 0
   },
   {
    "team": "Marcelo's Hall Stars",
-   "seed": 4,
+   "seed": 5,
    "team_elo": 1561,
-   "title": 0.6,
-   "qf": 81.0,
-   "sf": 41.6,
-   "final": 3.9,
+   "title": 0.51,
+   "qf": 64.9,
+   "sf": 33.4,
+   "final": 3.1,
    "top4_fargo": 529.5,
    "season_form": 7.7,
    "pedigree": 0
@@ -95,24 +95,12 @@
    "team": "Happy HALLers",
    "seed": 12,
    "team_elo": 1506,
-   "title": 0.05,
-   "qf": 31.2,
+   "title": 0.03,
+   "qf": 35.1,
    "sf": 13.2,
-   "final": 0.4,
+   "final": 0.3,
    "top4_fargo": 508.8,
    "season_form": -1.0,
-   "pedigree": 0
-  },
-  {
-   "team": "Da Fahy Talkin Bout",
-   "seed": 15,
-   "team_elo": 1496,
-   "title": 0.02,
-   "qf": 15.7,
-   "sf": 4.8,
-   "final": 0.2,
-   "top4_fargo": 505.8,
-   "season_form": -3.6,
    "pedigree": 0
   },
   {
@@ -120,7 +108,7 @@
    "seed": 8,
    "team_elo": 1446,
    "title": 0.01,
-   "qf": 53.1,
+   "qf": 53.5,
    "sf": 1.8,
    "final": 0.1,
    "top4_fargo": 469.0,
@@ -128,11 +116,23 @@
    "pedigree": 0
   },
   {
+   "team": "Da Fahy Talkin Bout",
+   "seed": 15,
+   "team_elo": 1496,
+   "title": 0.01,
+   "qf": 15.7,
+   "sf": 4.9,
+   "final": 0.2,
+   "top4_fargo": 505.8,
+   "season_form": -3.6,
+   "pedigree": 0
+  },
+  {
    "team": "Happy Pandas",
    "seed": 9,
    "team_elo": 1433,
    "title": 0.0,
-   "qf": 46.9,
+   "qf": 46.5,
    "sf": 1.4,
    "final": 0.0,
    "top4_fargo": 471.0,
@@ -144,7 +144,7 @@
    "seed": 10,
    "team_elo": 1427,
    "title": 0.0,
-   "qf": 12.3,
+   "qf": 12.5,
    "sf": 1.3,
    "final": 0.0,
    "top4_fargo": 445.8,
@@ -156,8 +156,8 @@
    "seed": 11,
    "team_elo": 1426,
    "title": 0.0,
-   "qf": 11.5,
-   "sf": 0.6,
+   "qf": 11.4,
+   "sf": 0.7,
    "final": 0.0,
    "top4_fargo": 450.0,
    "season_form": 23.4,
@@ -168,8 +168,8 @@
    "seed": 13,
    "team_elo": 1434,
    "title": 0.0,
-   "qf": 19.0,
-   "sf": 3.9,
+   "qf": 16.0,
+   "sf": 3.8,
    "final": 0.0,
    "top4_fargo": 457.5,
    "season_form": 18.8,
@@ -224,14 +224,14 @@
   },
   {
    "rank": 4,
-   "team": "Marcelo's Hall Stars",
+   "team": "Pilsner InnDecisives",
    "wins": 141,
    "losses": 83,
    "pct": 0.629
   },
   {
    "rank": 5,
-   "team": "Pilsner InnDecisives",
+   "team": "Marcelo's Hall Stars",
    "wins": 141,
    "losses": 83,
    "pct": 0.629
@@ -524,7 +524,7 @@
    "pct": 0.312
   }
  ],
- "standings_note": "Computed 2026-12-16 from every Fall 2026 score sheet (weeks 1-14) on sfpapool.org. Weeks 1-13 match the league's official standings page exactly; week 14 (Dec 15, 'Unofficial Results') folded in by hand because the official page stops at week 13. PROVISIONAL until the league posts final standings: three in-field ties - Marcelo's/Pilsner (141-83, H2H 8-8), Final Final/Coyle's (125-99, H2H 8-8) kept in the league's own week-13 order; Happy HALLers over Karl's (124-100) on H2H 11-5.",
+ "standings_note": "Computed 2026-12-16 from every Fall 2026 score sheet (weeks 1-14) on sfpapool.org. Weeks 1-13 match the league's official standings page exactly; week 14 (Dec 15, 'Unofficial Results') folded in by hand because the official page stops at week 13. Ties broken by the SFPA Fall 2026 Handbook order (head-to-head match, then division rank, then forfeit wins, then coin toss): Pilsner over Marcelo's (141-83 each; 8-8 head-to-head; Pilsner won Division 6, Marcelo's 2nd in Division 5); Final Final over Coyle's (125-99 each; 8-8 head-to-head; Final Final 2nd in Division 2, Coyle's 3rd in Division 3); Happy HALLers over Karl's (124-100 each; won head-to-head 11-5). Provisional until the league posts final standings.",
  "top4": {
   "Happy Lounge Rawhides": [
    "Mike Maxwell",
@@ -544,17 +544,17 @@
    "Roland Gabun",
    "Jeffrey Smith"
   ],
-  "Marcelo's Hall Stars": [
-   "Willie Gregory",
-   "Ben Green",
-   "Nithin Tharakan",
-   "Fearghal McEleney"
-  ],
   "Pilsner InnDecisives": [
    "Evan Burgess",
    "Thayer McDougle",
    "Skinner Castagnola-Arteaga",
    "James Neale"
+  ],
+  "Marcelo's Hall Stars": [
+   "Willie Gregory",
+   "Ben Green",
+   "Nithin Tharakan",
+   "Fearghal McEleney"
   ],
   "GDL Reserve Pool Sharks": [
    "Otoniel Jimenez",
@@ -644,21 +644,21 @@
     "played": false
    },
    {
-    "a": "Pilsner InnDecisives",
+    "a": "Marcelo's Hall Stars",
     "as": 5,
     "b": "Happy HALLers",
     "bs": 12,
-    "win": "Pilsner InnDecisives",
+    "win": "Marcelo's Hall Stars",
     "score": "9-7",
     "played": false
    },
    {
-    "a": "Marcelo's Hall Stars",
+    "a": "Pilsner InnDecisives",
     "as": 4,
     "b": "Karl's Freakin' Beacon",
     "bs": 13,
-    "win": "Marcelo's Hall Stars",
-    "score": "9-6",
+    "win": "Pilsner InnDecisives",
+    "score": "9-5",
     "played": false
    },
    {
@@ -709,12 +709,12 @@
     "played": false
    },
    {
-    "a": "Pilsner InnDecisives",
+    "a": "Marcelo's Hall Stars",
     "as": 5,
-    "b": "Marcelo's Hall Stars",
+    "b": "Pilsner InnDecisives",
     "bs": 4,
     "win": "Pilsner InnDecisives",
-    "score": "9-8",
+    "score": "8-9",
     "played": false
    },
    {
@@ -741,7 +741,7 @@
     "a": "Happy Lounge Rawhides",
     "as": 1,
     "b": "Pilsner InnDecisives",
-    "bs": 5,
+    "bs": 4,
     "win": "Happy Lounge Rawhides",
     "score": "9-5",
     "played": false
@@ -835,7 +835,7 @@
     "a": "Da Fahy Talkin Bout",
     "as": 15,
     "b": "Marcelo's Hall Stars",
-    "bs": 4,
+    "bs": 5,
     "win": "Marcelo's Hall Stars",
     "score": "7-9",
     "played": false
@@ -855,7 +855,7 @@
     "a": "Vic\u2019s Vixens",
     "as": 14,
     "b": "Marcelo's Hall Stars",
-    "bs": 4,
+    "bs": 5,
     "win": "Marcelo's Hall Stars",
     "score": "6-9",
     "played": false
@@ -866,14 +866,14 @@
     "a": "GDL Reserve Pool Sharks",
     "as": 6,
     "b": "Pilsner InnDecisives",
-    "bs": 5,
+    "bs": 4,
     "win": "GDL Reserve Pool Sharks",
     "score": "9-8",
     "played": false
    },
    {
     "a": "Marcelo's Hall Stars",
-    "as": 4,
+    "as": 5,
     "b": "La Mission Hall",
     "bs": 2,
     "win": "La Mission Hall",
@@ -912,21 +912,21 @@
   {
    "label": "Seed",
    "odds": {
-    "Happy Lounge Rawhides": 63.73,
+    "Happy Lounge Rawhides": 63.92,
     "La Mission Hall": 5.95,
-    "Temple Holy Smokes": 25.94,
-    "Marcelo's Hall Stars": 0.6,
-    "Pilsner InnDecisives": 0.9,
-    "GDL Reserve Pool Sharks": 1.46,
-    "Bus Stop Flyers": 1.36,
+    "Temple Holy Smokes": 25.7,
+    "Pilsner InnDecisives": 1.05,
+    "Marcelo's Hall Stars": 0.51,
+    "GDL Reserve Pool Sharks": 1.57,
+    "Bus Stop Flyers": 1.25,
     "The Hall Monitors": 0.01,
     "Happy Pandas": 0.0,
     "Final Final": 0.0,
     "Coyle's Shark Hunters": 0.0,
-    "Happy HALLers": 0.05,
+    "Happy HALLers": 0.03,
     "Karl's Freakin' Beacon": 0.0,
     "Vic\u2019s Vixens": 0.0,
-    "Da Fahy Talkin Bout": 0.02,
+    "Da Fahy Talkin Bout": 0.01,
     "Lucky Horseshoe Glue Factory": 0.0
    },
    "n_locked": 0
@@ -956,15 +956,15 @@
     "Happy Lounge Rawhides"
    ],
    "vs_nonrawhides": "17-2",
-   "title": 0.9,
-   "reach_final": 5.1
+   "title": 1.05,
+   "reach_final": 6.0
   },
   "favorite": {
    "team": "Happy Lounge Rawhides",
    "team_elo": 1734,
    "fargo": 616.5,
    "form": 7.1,
-   "title": 63.73,
+   "title": 63.92,
    "reach_final": 86.2
   },
   "bracket_halves": {
@@ -973,9 +973,9 @@
     "Lucky Horseshoe Glue Factory",
     "The Hall Monitors",
     "Happy Pandas",
-    "Pilsner InnDecisives",
-    "Happy HALLers",
     "Marcelo's Hall Stars",
+    "Happy HALLers",
+    "Pilsner InnDecisives",
     "Karl's Freakin' Beacon"
    ],
    "bottom": [
@@ -988,8 +988,8 @@
     "La Mission Hall",
     "Da Fahy Talkin Bout"
    ],
-   "top_title": 65.3,
-   "bottom_title": 34.7
+   "top_title": 65.5,
+   "bottom_title": 34.5
   }
  },
  "recap": null,
@@ -1066,21 +1066,21 @@
    ]
   },
   {
-   "heading": "(5) Pilsner vs (12) Happy HALLers",
+   "heading": "(5) Marcelo's vs (12) Happy HALLers",
    "tag": "Favorite",
    "body": [
-    "The model makes Pilsner a 69% pick for the match: a 56% edge per game, effective Fargo 543 to 508.",
-    "Regular-season meeting: Pilsner and Happy HALLers tied 8-8 in week 6.",
-    "The winner meets the winner of (4) Marcelo's vs (13) Karl's in the quarterfinals; the loser drops to the losers' bracket."
+    "The model makes Marcelo's a 65% pick for the match: a 55% edge per game, effective Fargo 535 to 508.",
+    "Regular-season meeting: Marcelo's won 10-6 in week 5.",
+    "The winner meets the winner of (4) Pilsner vs (13) Karl's in the quarterfinals; the loser drops to the losers' bracket."
    ]
   },
   {
-   "heading": "(4) Marcelo's vs (13) Karl's",
+   "heading": "(4) Pilsner vs (13) Karl's",
    "tag": "Heavy favorite",
    "body": [
-    "The model makes Marcelo's an 81% pick for the match: a 61% edge per game, effective Fargo 535 to 472.",
+    "The model makes Pilsner an 84% pick for the match: a 62% edge per game, effective Fargo 543 to 472.",
     "The two teams did not meet in the regular season.",
-    "The winner meets the winner of (5) Pilsner vs (12) Happy HALLers in the quarterfinals; the loser drops to the losers' bracket."
+    "The winner meets the winner of (5) Marcelo's vs (12) Happy HALLers in the quarterfinals; the loser drops to the losers' bracket."
    ]
   },
   {
@@ -1135,9 +1135,9 @@
  "state_of_play": {
   "heading": "Before the break: the state of play",
   "body": [
-   "<b>Rawhides</b> enter the City Championship as the clear favorite at <b>63.7%</b>, and nothing about their regular season argues otherwise: <b>12-1-1</b> in matches, 163-61 in games (0.728), the best record in the league and the best top-4 lineup in the field (616.5 Fargo, led by Mike Maxwell and Steven Waldon). They are also chasing history: five titles in a row going back to Spring 2024. The model gives them an 86.2% chance of at least reaching the grand final.",
-   "The second-best odds belong to <b>Temple</b> (25.9%), and they come with an asterisk. Temple's rating leans on <b>Irish Cortez</b>, whose 676 Fargo is the highest of any player in the league; he went 18-2 in his 5 appearances but has not played since week 11. Rawhides beat Temple twice this fall (11-5 in week 9, 11-5 in week 14), both times without him. If Temple's playoff lineup does not include him, the simulation drops Temple to <b>5.5%</b> and lifts Rawhides to <b>77.6%</b>. Temple's real title chance sits somewhere between those two numbers, depending on who shows up.",
-   "The draw splits the contenders unevenly. Rawhides' half of the bracket holds Pilsner and Marcelo's, who are a combined 1.5% to win it all. The other half stacks GDL Reserve, Temple, Bus Stop and La Mission together: at most one of them can come out of the winners' bracket, and the rest drop into the one-loss side early. The projected winners'-bracket final is Rawhides vs. Temple, with La Mission the most likely team to fight back through the losers' bracket.",
+   "<b>Rawhides</b> enter the City Championship as the clear favorite at <b>63.9%</b>, and nothing about their regular season argues otherwise: <b>12-1-1</b> in matches, 163-61 in games (0.728), the best record in the league and the best top-4 lineup in the field (616.5 Fargo, led by Mike Maxwell and Steven Waldon). They are also chasing history: five titles in a row going back to Spring 2024. The model gives them an 86.2% chance of at least reaching the grand final.",
+   "The second-best odds belong to <b>Temple</b> (25.7%), and they come with an asterisk. Temple's rating leans on <b>Irish Cortez</b>, whose 676 Fargo is the highest of any player in the league; he went 18-2 in his 5 appearances but has not played since week 11. Rawhides beat Temple twice this fall (11-5 in week 9, 11-5 in week 14), both times without him. If Temple's playoff lineup does not include him, the simulation drops Temple to <b>5.5%</b> and lifts Rawhides to <b>77.5%</b>. Temple's real title chance sits somewhere between those two numbers, depending on who shows up.",
+   "The draw splits the contenders unevenly. Rawhides' half of the bracket holds Marcelo's and Pilsner, who are a combined 1.6% to win it all. The other half stacks GDL Reserve, Temple, Bus Stop and La Mission together: at most one of them can come out of the winners' bracket, and the rest drop into the one-loss side early. The projected winners'-bracket final is Rawhides vs. Temple, with La Mission the most likely team to fight back through the losers' bracket.",
    "One model change from the spring: Pilsner's playoff pedigree bump is gone. Last season it rested on a perfect record against everyone except Rawhides; after losses to Bus Stop and El Farolito in the spring playoffs, their last four seasons come to a 14-7 playoff record, which no longer clears the statistical bar. Every team is now rated on its lineup and its season form alone."
   ]
  },
