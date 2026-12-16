@@ -1,6 +1,6 @@
 {
  "updated": "December 16, 2026",
- "updated_full": "Dec 16, 2026, 2:03 PM",
+ "updated_full": "Dec 16, 2026, 2:10 PM",
  "season": "SFPA Fall 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "Temple Holy Smokes",
@@ -1133,10 +1133,13 @@
  "looking_ahead_heading": "First round preview",
  "looking_ahead_intro": "Eight winners'-bracket matches open the City Championship, ordered here from closest to most lopsided. Nobody goes home in round one: every loser drops to the losers' bracket and needs a second loss to be eliminated.",
  "state_of_play": {
-  "heading": "Before the break: the state of play",
+  "heading": "Six for history, and the team built to stop it",
   "body": [
-   "<b>Rawhides</b> enter the City Championship as the clear favorite at <b>63.9%</b>, and nothing about their regular season argues otherwise: <b>12-1-1</b> in matches, 163-61 in games (0.728), the best record in the league and the best top-4 lineup in the field (616.5 Fargo, led by Mike Maxwell and Steven Waldon). They are also chasing history: five titles in a row going back to Spring 2024. The model gives them an 86.2% chance of at least reaching the grand final.",
-   "The second-best odds belong to <b>Temple</b> (25.7%), and they come with an asterisk. Temple's rating leans on <b>Irish Cortez</b>, whose 676 Fargo is the highest of any player in the league; he went 18-2 in his 5 appearances but has not played since week 11. Rawhides beat Temple twice this fall (11-5 in week 9, 11-5 in week 14), both times without him. If Temple's playoff lineup does not include him, the simulation drops Temple to <b>5.5%</b> and lifts Rawhides to <b>77.5%</b>. Temple's real title chance sits somewhere between those two numbers, depending on who shows up.",
+   "<b>Five straight titles. One more ties the record.</b> Rawhides have won every City Championship since Spring 2024. A sixth would tie the league record: six in a row, set by Skip's Tavern from Spring 2007 through Fall 2009, the longest unbroken run under one team name on the SFPA's list of champions. One man links the two runs: Bob Simon, on Rawhides' roster today, is listed on Skip's Tavern's championship rosters from that stretch.",
+   "They arrive as the clear favorite, at <b>63.9%</b> to win it and an 86.2% chance of at least reaching the grand final. The regular season gave nobody a reason to doubt them: <b>12-1-1</b> in matches, 163-61 in games (0.728), the best record in the league, and the strongest top four in the field (616.5 Fargo, led by Mike Maxwell and Steven Waldon). Their one loss came 6-10 to Bus Stop in week 10. The question for the next month is whether anyone can beat them when it counts.",
+   "<b>Temple Holy Smokes were built for this.</b> They put together the most dangerous top end in the league: <b>Irish Cortez</b>, whose 676 Fargo rating is the highest of any player in the SFPA, alongside Antonio Cracchiolo (586) and Roland Gabun (570). Leon Waki, a three-time champion with Rawhides (Spring 2018, Fall 2022 and Spring 2024), now plays for Temple. With Cortez in the lineup, Temple went <b>4-0-1</b> in matches, beating Marcelo's and Bus Stop and drawing La Mission, and he went 18-2 himself, winning 90% of his games.",
+   "<b>Since week 11, he has not played.</b> That is three straight weeks without him. Without him Temple went 6-3-0, and every loss came in his absence, including both meetings with Rawhides (5-11 in week 9, 5-11 in week 14). Rawhides have not faced him once this season. That single question moves the whole board: with Cortez, Temple are <b>25.7%</b> to win the title; without him, <b>5.5%</b>, and Rawhides climb to <b>77.5%</b>.",
+   "Temple do not need him for a first-round match against Vic's Vixens. They need him for the night they meet Rawhides, projected for the winners'-bracket final. If he is in the lineup that night, this is a two-team race for the title: the model gives Rawhides or Temple the trophy in <b>89.6%</b> of simulated tournaments. If he is not, Rawhides' run at the record is the story of the playoffs.",
    "The draw splits the contenders unevenly. Rawhides' half of the bracket holds Marcelo's and Pilsner, who are a combined 1.6% to win it all. The other half stacks GDL Reserve, Temple, Bus Stop and La Mission together: at most one of them can come out of the winners' bracket, and the rest drop into the one-loss side early. The projected winners'-bracket final is Rawhides vs. Temple, with La Mission the most likely team to fight back through the losers' bracket.",
    "One model change from the spring: Pilsner's playoff pedigree bump is gone. Last season it rested on a perfect record against everyone except Rawhides; after losses to Bus Stop and El Farolito in the spring playoffs, their last four seasons come to a 14-7 playoff record, which no longer clears the statistical bar. Every team is now rated on its lineup and its season form alone."
   ]
