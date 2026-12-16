@@ -1,6 +1,6 @@
 {
  "updated": "December 16, 2026",
- "updated_full": "Dec 16, 2026, 2:10 PM",
+ "updated_full": "Dec 16, 2026, 2:12 PM",
  "season": "SFPA Fall 2026 City Championship",
  "champion": "Happy Lounge Rawhides",
  "runner_up": "Temple Holy Smokes",
@@ -16,6 +16,7 @@
    "sf": 96.2,
    "final": 86.2,
    "top4_fargo": 616.5,
+   "top4_median": 609.0,
    "season_form": 7.1,
    "pedigree": 0
   },
@@ -28,6 +29,7 @@
    "sf": 73.7,
    "final": 61.7,
    "top4_fargo": 591.0,
+   "top4_median": 578.0,
    "season_form": 18.9,
    "pedigree": 0
   },
@@ -40,6 +42,7 @@
    "sf": 56.7,
    "final": 24.7,
    "top4_fargo": 568.2,
+   "top4_median": 557.5,
    "season_form": 10.8,
    "pedigree": 0
   },
@@ -52,6 +55,7 @@
    "sf": 24.5,
    "final": 9.2,
    "top4_fargo": 551.0,
+   "top4_median": 545.0,
    "season_form": 5.7,
    "pedigree": 0
   },
@@ -64,6 +68,7 @@
    "sf": 37.1,
    "final": 8.4,
    "top4_fargo": 553.8,
+   "top4_median": 555.0,
    "season_form": -2.9,
    "pedigree": 0
   },
@@ -76,6 +81,7 @@
    "sf": 49.6,
    "final": 6.0,
    "top4_fargo": 537.5,
+   "top4_median": 535.5,
    "season_form": 7.5,
    "pedigree": 0
   },
@@ -88,6 +94,7 @@
    "sf": 33.4,
    "final": 3.1,
    "top4_fargo": 529.5,
+   "top4_median": 530.0,
    "season_form": 7.7,
    "pedigree": 0
   },
@@ -100,6 +107,7 @@
    "sf": 13.2,
    "final": 0.3,
    "top4_fargo": 508.8,
+   "top4_median": 491.0,
    "season_form": -1.0,
    "pedigree": 0
   },
@@ -112,6 +120,7 @@
    "sf": 1.8,
    "final": 0.1,
    "top4_fargo": 469.0,
+   "top4_median": 461.5,
    "season_form": 11.7,
    "pedigree": 0
   },
@@ -124,6 +133,7 @@
    "sf": 4.9,
    "final": 0.2,
    "top4_fargo": 505.8,
+   "top4_median": 500.5,
    "season_form": -3.6,
    "pedigree": 0
   },
@@ -136,6 +146,7 @@
    "sf": 1.4,
    "final": 0.0,
    "top4_fargo": 471.0,
+   "top4_median": 466.0,
    "season_form": 0.4,
    "pedigree": 0
   },
@@ -148,6 +159,7 @@
    "sf": 1.3,
    "final": 0.0,
    "top4_fargo": 445.8,
+   "top4_median": 444.5,
    "season_form": 29.6,
    "pedigree": 0
   },
@@ -160,6 +172,7 @@
    "sf": 0.7,
    "final": 0.0,
    "top4_fargo": 450.0,
+   "top4_median": 445.5,
    "season_form": 23.4,
    "pedigree": 0
   },
@@ -172,6 +185,7 @@
    "sf": 3.8,
    "final": 0.0,
    "top4_fargo": 457.5,
+   "top4_median": 450.5,
    "season_form": 18.8,
    "pedigree": 0
   },
@@ -184,6 +198,7 @@
    "sf": 1.2,
    "final": 0.1,
    "top4_fargo": 483.2,
+   "top4_median": 484.0,
    "season_form": 4.9,
    "pedigree": 0
   },
@@ -196,6 +211,7 @@
    "sf": 0.6,
    "final": 0.0,
    "top4_fargo": 449.0,
+   "top4_median": 417.0,
    "season_form": -6.2,
    "pedigree": 0
   }
@@ -621,6 +637,296 @@
    "Rick Bradford",
    "Ross Gebelein",
    "Fin Taylor"
+  ]
+ },
+ "top4_fargo_players": {
+  "Happy Lounge Rawhides": [
+   [
+    "Mike Maxwell",
+    648
+   ],
+   [
+    "Steven Waldon",
+    612
+   ],
+   [
+    "Kevin Scheper",
+    606
+   ],
+   [
+    "Joshua Maldonado",
+    600
+   ]
+  ],
+  "La Mission Hall": [
+   [
+    "Felix Santos",
+    617
+   ],
+   [
+    "Larry Reyes",
+    570
+   ],
+   [
+    "Cecilio Perez",
+    545
+   ],
+   [
+    "Alexis Lara",
+    541
+   ]
+  ],
+  "Temple Holy Smokes": [
+   [
+    "Irish Cortez",
+    676
+   ],
+   [
+    "Antonio Cracchiolo",
+    586
+   ],
+   [
+    "Roland Gabun",
+    570
+   ],
+   [
+    "Jeffrey Smith",
+    532
+   ]
+  ],
+  "Pilsner InnDecisives": [
+   [
+    "Evan Burgess",
+    578
+   ],
+   [
+    "Thayer McDougle",
+    560
+   ],
+   [
+    "Skinner Castagnola-Arteaga",
+    511
+   ],
+   [
+    "James Neale",
+    501
+   ]
+  ],
+  "Marcelo's Hall Stars": [
+   [
+    "Willie Gregory",
+    554
+   ],
+   [
+    "Ben Green",
+    535
+   ],
+   [
+    "Nithin Tharakan",
+    525
+   ],
+   [
+    "Fearghal McEleney",
+    504
+   ]
+  ],
+  "GDL Reserve Pool Sharks": [
+   [
+    "Otoniel Jimenez",
+    625
+   ],
+   [
+    "Oscar Samayoa",
+    588
+   ],
+   [
+    "Daniel Rosillo",
+    502
+   ],
+   [
+    "Juan Cortes",
+    489
+   ]
+  ],
+  "Bus Stop Flyers": [
+   [
+    "Rene Loria",
+    578
+   ],
+   [
+    "Wade Hargrove",
+    556
+   ],
+   [
+    "Chris Loughran",
+    554
+   ],
+   [
+    "Tom Purcell",
+    527
+   ]
+  ],
+  "The Hall Monitors": [
+   [
+    "Clancy Green",
+    543
+   ],
+   [
+    "Hugh Fountain",
+    486
+   ],
+   [
+    "Abbas Qabazard",
+    437
+   ],
+   [
+    "Joe Suetholz",
+    410
+   ]
+  ],
+  "Happy Pandas": [
+   [
+    "Rodney Zarnegar",
+    497
+   ],
+   [
+    "Ari Cowan",
+    474
+   ],
+   [
+    "Tina Asuncion",
+    458
+   ],
+   [
+    "Travis Yallup",
+    455
+   ]
+  ],
+  "Final Final": [
+   [
+    "Mark Onde",
+    462
+   ],
+   [
+    "Preston Hudson",
+    457
+   ],
+   [
+    "Julian Friedman",
+    432
+   ],
+   [
+    "Matt O'Driscoll",
+    432
+   ]
+  ],
+  "Coyle's Shark Hunters": [
+   [
+    "Jayr Bermudez",
+    487
+   ],
+   [
+    "Keith Winston",
+    456
+   ],
+   [
+    "Elmo Lum",
+    435
+   ],
+   [
+    "Sam Khozindar",
+    422
+   ]
+  ],
+  "Happy HALLers": [
+   [
+    "Modi Shantharam",
+    588
+   ],
+   [
+    "Martin Smidak",
+    516
+   ],
+   [
+    "Yuko Takahashi",
+    466
+   ],
+   [
+    "Sara Thomas",
+    465
+   ]
+  ],
+  "Karl's Freakin' Beacon": [
+   [
+    "Van Thai",
+    505
+   ],
+   [
+    "Greg Sensibaugh",
+    473
+   ],
+   [
+    "Scott Collyer",
+    428
+   ],
+   [
+    "Paddy Page",
+    424
+   ]
+  ],
+  "Vic\u2019s Vixens": [
+   [
+    "Clayton Lapointe",
+    522
+   ],
+   [
+    "Albert Yip",
+    494
+   ],
+   [
+    "Daniel Campagna",
+    474
+   ],
+   [
+    "Marco Scabin",
+    443
+   ]
+  ],
+  "Da Fahy Talkin Bout": [
+   [
+    "Michael Diep",
+    539
+   ],
+   [
+    "Greg Johns",
+    506
+   ],
+   [
+    "Pierre Prevot",
+    495
+   ],
+   [
+    "JM Reasonda",
+    483
+   ]
+  ],
+  "Lucky Horseshoe Glue Factory": [
+   [
+    "James Horsfall",
+    572
+   ],
+   [
+    "Rick Bradford",
+    431
+   ],
+   [
+    "Ross Gebelein",
+    403
+   ],
+   [
+    "Fin Taylor",
+    390
+   ]
   ]
  },
  "bracket": {

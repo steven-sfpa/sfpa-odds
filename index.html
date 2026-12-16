@@ -37,6 +37,12 @@
   td{padding:8px 11px;border-top:1px solid var(--line)}
   tr.fav td{background:#FBF1D6}
   tr.fav td:first-child{font-weight:700}
+  .pill{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 10px;border-radius:999px;border:1.5px solid #c3c8cf;color:#5a6472;background:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;line-height:1.6;white-space:nowrap}
+  .pill.heavy{background:var(--green);border-color:var(--green);color:#fff}
+  .pill.fav{border-color:var(--green);color:var(--green)}
+  .pill.close{background:#E0892B;border-color:#E0892B;color:#fff}
+  .pill.elim{background:var(--red);border-color:var(--red);color:#fff}
+  .pill.big{background:var(--gold);border-color:var(--gold);color:var(--ink)}
   .seed{display:inline-block;min-width:21px;height:21px;line-height:21px;text-align:center;background:var(--grey);border-radius:50%;font-size:11px;color:var(--muted);margin-right:7px}
   .chartbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
   .heat{width:100%;border-collapse:collapse;font-size:13px;margin:14px 0}
@@ -92,6 +98,8 @@
 var GOLD="#C8A24B",GREEN="#1B7A43",INK="#0B1F3A",STEEL="#7d8aa0",MUTED="#5a6472",RED="#B23A3A";
 var LINE=["#0B1F3A","#C8A24B","#1B7A43","#B23A3A","#534AB7","#1D9E75"];
 function esc(s){return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function pillClass(t){t=(t||'').toLowerCase();return t.indexOf('heavy')>=0?'heavy':t.indexOf('closest')>=0?'close':t==='favorite'?'fav':t.indexOf('go home')>=0?'elim':(t.indexOf('final')>=0||t.indexOf('hot seat')>=0)?'big':'';}
+function tp(d,team){var a=d.top4_fargo_players&&d.top4_fargo_players[team];if(a&&a.length)return a.map(function(x){return esc(x[0])+' ('+x[1]+')';}).join(', ');return d.top4&&d.top4[team]?esc(d.top4[team].join(', ')):'';}
 function pct(p){return p==null?"—":(+p).toFixed(1)+"%";}
 function p0(p){return p==null?"—":Math.round(+p)+"%";}
 function ss(n){return '<span class="seed">'+n+'</span>';}
@@ -175,7 +183,7 @@ function render(d){
   if(la && la.length){
     S_ahead='<section id="ahead"><h2>'+esc(d.looking_ahead_heading||'Looking ahead')+'</h2>'+(d.looking_ahead_intro?'<p>'+esc(d.looking_ahead_intro)+'</p>':'')
       + la.map(function(m){
-          return '<h3 style="margin-top:1.1em">'+esc(m.heading)+' <span class="small" style="color:#8a8f98;font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:11px">· '+esc(m.tag)+'</span></h3>'
+          return '<h3 style="margin-top:1.1em">'+esc(m.heading)+' <span class="pill '+pillClass(m.tag)+'">'+esc(m.tag)+'</span></h3>'
             + m.body.map(function(p){return '<p>'+esc(p)+'</p>';}).join('');
         }).join('')
       +'</section>';
@@ -212,11 +220,11 @@ function render(d){
     var fr3=d.standings.slice(0,18).map(function(s,i){
       var x=byT[s.team], out=i>=16;
       return '<tr'+(out?' style="color:#8a8f98"':'')+'><td>'+(out?'<span class="seed" style="background:#ccc">–</span>':ss(i+1))+esc(s.team)+(i===16?' <span class="small">(first team out)</span>':'')+'</td>'
-        +'<td class="num">'+s.wins+'-'+s.losses+'</td><td class="num hide-sm">'+(+s.pct).toFixed(3)+'</td>'
-        +'<td class="num">'+(x?x.top4_fargo:'—')+'</td><td class="small hide-sm">'+(x&&d.top4&&d.top4[s.team]?esc(d.top4[s.team].join(', ')):'')+'</td></tr>';
+        +'<td class="num">'+s.wins+'-'+s.losses+'</td><td class="num hide-sm">'+(100*s.pct).toFixed(1)+'%</td>'
+        +'<td class="num">'+(x?Math.round(x.top4_fargo):'—')+'</td><td class="small hide-sm">'+(x?tp(d,s.team):'')+'</td></tr>';
     }).join('');
     S_field='<section id="field"><h2>The field</h2><p>Sixteen teams qualified by game-winning percentage over the 14-week regular season. Top-4 Fargo is the average rating of each team\'s four highest-rated regulars (players with at least three appearances), the lineup the model assumes they field in the playoffs.</p>'
-      +'<table><thead><tr><th>Seed / team</th><th class="num">Games W-L</th><th class="num hide-sm">Pct</th><th class="num">Top-4 Fargo</th><th class="hide-sm">Top four</th></tr></thead><tbody>'+fr3+'</tbody></table>'
+      +'<table><thead><tr><th>Seed / team</th><th class="num">Games W-L</th><th class="num hide-sm">Win %</th><th class="num">Top-4 Fargo</th><th class="hide-sm">Top four (Fargo)</th></tr></thead><tbody>'+fr3+'</tbody></table>'
       +'<p class="small">'+esc(d.standings_note||'')+'</p></section>';
   }
 
@@ -268,11 +276,11 @@ function render(d){
 
   /* POWER (Team Elo) */
   var pr=t.slice().sort(function(a,b){return b.team_elo-a.team_elo;}).map(function(x){
-    return '<tr><td>'+ss(x.seed)+esc(x.team)+'</td><td class="num">'+x.team_elo+'</td><td class="num">'+x.top4_fargo+'</td><td class="num hide-sm">'+pct(x.title)+'</td></tr>';
+    return '<tr><td>'+ss(x.seed)+esc(x.team)+'</td><td class="num">'+x.team_elo+'</td><td class="num">'+Math.round(x.top4_fargo)+'</td><td class="num">'+(x.top4_median==null?'—':Math.round(x.top4_median))+'</td><td class="num hide-sm">'+pct(x.title)+'</td></tr>';
   }).join('');
   h+='<section id="power"><h2>Team Elo — overall strength</h2>'
-   +'<p>Each team\'s strength rating: the Fargo of their best playoff lineup, adjusted for how they actually played this season, plus a data-tested pedigree where earned. Higher = stronger. This is what drives the title odds above.</p>'
-   +'<table><thead><tr><th>Team</th><th class="num">Team Elo</th><th class="num">Top-4 Fargo</th><th class="num hide-sm">Title %</th></tr></thead><tbody>'+pr+'</tbody></table></section>';
+   +'<p>Each team\'s strength rating: the Fargo of their best playoff lineup, adjusted for how they actually played this season, plus a data-tested pedigree where earned. Higher = stronger. This is what drives the title odds above. Top-4 Fargo is shown two ways: the average, which the model uses, and the median (the midpoint of the four ratings), which one standout player moves less.</p>'
+   +'<table><thead><tr><th>Team</th><th class="num">Team Elo</th><th class="num">Top-4 Fargo (average)</th><th class="num">Top-4 Fargo (median)</th><th class="num hide-sm">Title %</th></tr></thead><tbody>'+pr+'</tbody></table></section>';
 
   /* METHOD */
   var ped=d.pedigree_note, bt=d.backtest||{};
