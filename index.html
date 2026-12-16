@@ -73,15 +73,40 @@
   .appendix{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px}
   footer{padding:26px 0;font-size:12.5px;color:var(--muted)}
   .err{background:#fdecea;border:1px solid #f5c2c0;color:#9b2c2c;padding:14px;border-radius:10px;margin:30px 0}
+  /* left sidebar navigation (wide screens); the sticky top bar remains on narrow screens */
+  #side{display:none}
+  nav a.on{color:var(--green);font-weight:700}
+  @media(min-width:1180px){
+    nav{display:none}
+    #side{display:block;position:fixed;top:0;left:0;bottom:0;width:230px;overflow-y:auto;background:#fff;border-right:1px solid var(--line);padding:22px 0 30px;z-index:30}
+    .wrap{margin-left:max(250px,calc((100vw - 900px)/2))}
+  }
+  #side .brand{font-weight:700;font-size:14px;padding:0 20px 2px;color:var(--ink)}
+  #side .brand small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+  #side .grp{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:16px 20px 4px;font-weight:600}
+  #side a{display:block;padding:5px 20px 5px 17px;font-size:13.5px;color:var(--ink);text-decoration:none;border-left:3px solid transparent}
+  #side a:hover{background:var(--grey)}
+  #side a.on{border-left-color:var(--gold);background:#FBF1D6;font-weight:600}
+  #side .top{margin-top:14px;color:var(--muted);font-size:12.5px}
+  section{scroll-margin-top:56px}
+  @media(min-width:1180px){section{scroll-margin-top:12px}}
+  .jump{display:inline-block;margin:4px 0 0;padding:6px 12px;border:1px solid var(--green);border-radius:8px;color:var(--green);text-decoration:none;font-size:13.5px;font-weight:600}
+  .jump:hover{background:var(--green);color:#fff}
+  .whatif{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0}
+  .whatif input[type=range]{width:100%;accent-color:var(--green)}
+  .whatif .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+  .whatif .val{font-size:15px;font-weight:600}
+  .wfnote{display:none;margin-top:12px;background:#FFF4E0;border:1px solid #E0892B;border-left:4px solid #E0892B;border-radius:8px;padding:10px 12px;font-size:13.5px}
+  .wfnote.show{display:block}
+  .wfnote button{margin-left:6px;font:inherit;font-size:12.5px;font-weight:600;color:#fff;background:#E0892B;border:0;border-radius:6px;padding:3px 10px;cursor:pointer}
+  th.wfcol{background:#E0892B}
+  td.up{color:var(--green)} td.down{color:var(--red)}
   @media(max-width:560px){h1{font-size:24px}.hide-sm{display:none}td,th{padding:7px 8px;font-size:13px}}
 </style>
 </head>
 <body>
-<nav><div class="inner">
-  <a href="#odds">Title odds</a><a href="#bracket">Bracket</a><a href="#recap">Last round's results</a><a href="#ahead">Looking ahead</a><a href="#standouts">Standouts</a><a href="#performance">Performance</a>
-  <a href="#movement">Odds over time</a><a href="#oddstable">Full board</a><a href="#power">Team Elo</a><a href="#method">Method</a>
-  <a href="#form">Season form</a><a href="#pdf">PDFs</a>
-</div></nav>
+<nav><div class="inner" id="topnav"></div></nav>
+<aside id="side" aria-label="Sections"></aside>
 
 <div class="wrap">
   <header class="hero">
@@ -125,16 +150,21 @@ function render(d){
      +'<div class="card"><div class="lab">2nd</div><div class="val">'+p0(t3[1].title)+'</div><div class="small">'+esc(short(t3[1].team))+'</div></div>'
      +'<div class="card"><div class="lab">3rd</div><div class="val">'+p0(t3[2].title)+'</div><div class="small">'+esc(short(t3[2].team))+'</div></div>'
    +'</div>'
-   +'<div class="chartbox"><canvas id="oddsChart" role="img" aria-label="Title odds bar chart"></canvas></div></section>';
+   +'<div class="chartbox"><canvas id="oddsChart" role="img" aria-label="Title odds bar chart"></canvas></div>'
+   +'<a class="jump" href="#oddstable">Every team\'s title odds, with a what-if slider →</a></section>';
 
-  /* FULL TITLE-ODDS TABLE (moved down: after the stories, bracket and charts) */
-  var oddsRows=t.map(function(x,i){
-    return '<tr class="'+(i===0?'fav':'')+'"><td>'+ss(x.seed)+esc(x.team)+'</td>'
-      +'<td class="num">'+pct(x.title)+'</td><td class="num hide-sm">'+pct(x.final)+'</td></tr>';
-  }).join('');
-  var S_oddsTable='<section id="oddstable"><h2>Every team\'s title odds</h2>'
-   +'<p class="small">The full board — championship probability and how often each team reaches the grand final, across 60,000 simulations.'+(d.timeseries.length>1?' Teams already eliminated sit at 0%.':' A 0.0% means fewer than about 1 in 2,000 simulated tournaments.')+'</p>'
-   +'<table><thead><tr><th>Team</th><th class="num">Title %</th><th class="num hide-sm">Reach grand final</th></tr></thead><tbody>'+oddsRows+'</tbody></table></section>';
+  /* FULL TITLE-ODDS TABLE + what-if slider (data/build_whatif.py: strength gaps scaled toward the field average) */
+  var wf=d.whatif, S_oddsTable='<section id="oddstable"><h2>Every team\'s title odds</h2>'
+   +'<p class="small">The full board: championship probability and how often each team reaches the grand final, across 60,000 simulations.'+(d.timeseries.length>1?' Teams already eliminated sit at 0%.':' A 0.0% means fewer than about 1 in 2,000 simulated tournaments.')+'</p>';
+  if(wf&&wf.levels&&wf.levels.length){
+    S_oddsTable+='<div class="whatif"><h3 style="margin-top:0">What if Fargo counts for less?</h3>'
+     +'<p class="small" style="margin-top:0">The model takes Fargo ratings at face value. This slider asks what happens if they matter less on playoff night. At 50%, every strength gap between two teams is cut in half, so a 70-point edge plays like a 35-point edge. At 0%, every game is a coin flip. The bracket does not change; only the odds. For reference, in this season\'s regular-season backtest favorites won slightly <i>more</i> often than the model predicted, which supports the 100% setting.</p>'
+     +'<div class="val" id="wfLabel"></div>'
+     +'<input type="range" id="wfSlider" min="0" max="100" step="10" value="100" aria-label="How much Fargo decides each game">'
+     +'<div class="ends"><span>0%: every game a coin flip</span><span>100%: the model</span></div>'
+     +'<div class="wfnote" id="wfNote" role="status" aria-live="polite"><b>What-if view.</b> Only the <b>"At this setting"</b> column in the table below has changed. The chart, bracket, stories, previews and every other number on this page still use the published model (100%). <button type="button" id="wfReset">Reset to the model</button></div></div>';
+  }
+  S_oddsTable+='<table><thead><tr><th>Team</th><th class="num">Title % (model)</th><th class="num" id="wfHead">'+(wf?'At this setting':'')+'</th><th class="num hide-sm">Reach grand final (model)</th></tr></thead><tbody id="wfBody"></tbody></table></section>';
 
   /* SPECIAL THURSDAY UPDATE — mid-week bulletin, rendered above Last Round's Results (data/build_special_update.py) */
   var su=d.special_update, S_special='';
@@ -314,7 +344,7 @@ function render(d){
   h+='<section id="pdf" style="border-bottom:none"><h2>Printable snapshots</h2><p>Each update saves a permanent dated PDF of the full report. Earlier seasons, with their final pages and every snapshot, are in the <a href="archive/">past-seasons archive</a>.</p>'+sn+'</section>';
 
   document.getElementById('content').innerHTML=h;
-  drawOdds(t); drawTimeseries(d.timeseries); drawCalib(d.backtest);
+  drawOdds(t); drawTimeseries(d.timeseries); drawCalib(d.backtest); drawBoard(d); buildNav();
   fetch('bracket.svg?'+Date.now()).then(function(r){return r.ok?r.text():'';}).then(function(svg){
     var el=document.getElementById('bracketSvg'); if(el&&svg){el.innerHTML='<div style="min-width:1042px">'+svg+'</div>';}
   });
@@ -335,6 +365,54 @@ function drawOdds(teams){
   new Chart(ctx,{type:'bar',data:{labels:top.map(function(t){return short(t.team);}),datasets:[{data:top.map(function(t){return t.title;}),backgroundColor:top.map(function(t,i){return i===0?GOLD:(i<4?GREEN:STEEL);}),borderRadius:4}]},
     options:{indexAxis:'y',plugins:{legend:{display:false},title:{display:true,text:'Title probability (%)',color:MUTED}},scales:{x:{ticks:{color:MUTED},grid:{color:'#eee'}},y:{ticks:{color:INK},grid:{display:false}}},responsive:true,maintainAspectRatio:false}});
   ctx.parentNode.style.height=(top.length*30+60)+'px';
+}
+function drawBoard(d){
+  var t=d.teams,wf=d.whatif,body=document.getElementById('wfBody');if(!body)return;
+  var sl=document.getElementById('wfSlider'),lab=document.getElementById('wfLabel');
+  function upd(){
+    var w=sl?+sl.value:100,L=null;
+    if(wf)wf.levels.forEach(function(x){if(x.weight===w)L=x;});
+    body.innerHTML=t.map(function(x,i){
+      var v=L?L.title[x.team]:null,f=x.final,dl=v==null?0:v-x.title;
+      var cls=(w===100||Math.abs(dl)<0.05)?'':(dl>0?'up':'down');
+      return '<tr class="'+(i===0?'fav':'')+'"><td>'+ss(x.seed)+esc(x.team)+'</td><td class="num">'+pct(x.title)+'</td>'
+        +'<td class="num '+cls+'">'+(v==null?'':'<b>'+pct(v)+'</b>')+'</td><td class="num hide-sm">'+pct(f)+'</td></tr>';
+    }).join('');
+    var note=document.getElementById('wfNote'),hd=document.getElementById('wfHead');
+    if(note)note.classList.toggle('show',w!==100);
+    if(hd){hd.textContent=w===100?'At this setting':'What-if ('+w+'% Fargo)';hd.classList.toggle('wfcol',w!==100);}
+    if(lab)lab.innerHTML='How much Fargo decides each game: <span style="color:'+GREEN+'">'+w+'%</span>'+(w===100?' (the published model)':w===0?' (pure coin flips)':' (a 70-point Fargo edge plays like '+Math.round(0.7*w)+' points)');
+  }
+  if(sl)sl.addEventListener('input',upd);
+  var rs=document.getElementById('wfReset');if(rs)rs.addEventListener('click',function(){sl.value=100;upd();sl.focus();});
+  upd();
+}
+/* Section navigation: built from the sections actually rendered, so it never lists a section that is absent. */
+var NAV=[['Overview',[['odds','Title odds'],['bracket','Bracket'],['oddstable',"Every team's odds"]]],
+  ['The story',[['state','State of play'],['field','The field'],['thursday','Thursday update'],['recap',"Last round's results"],['ahead','Looking ahead']]],
+  ['Players',[['standouts','Playoff standouts'],['performance','Performance ratings']]],
+  ['The numbers',[['movement','Odds over time'],['power','Team Elo'],['method','How it works'],['form','Season form']]],
+  ['Archive',[['pdf','PDF snapshots']]]];
+function buildNav(){
+  var side='<div class="brand">City Championship<small>Fall 2026 title odds</small></div>',top='';
+  NAV.forEach(function(g){
+    var items=g[1].filter(function(x){return document.getElementById(x[0]);});
+    if(!items.length)return;
+    side+='<div class="grp">'+g[0]+'</div>';
+    items.forEach(function(x){side+='<a href="#'+x[0]+'" data-s="'+x[0]+'">'+x[1]+'</a>';top+='<a href="#'+x[0]+'" data-s="'+x[0]+'">'+x[1]+'</a>';});
+  });
+  side+='<a class="top" href="#">↑ Back to top</a><a class="top" href="archive/">Past seasons</a>';
+  document.getElementById('side').innerHTML=side;document.getElementById('topnav').innerHTML=top;
+  var links=document.querySelectorAll('#side a[data-s], #topnav a[data-s]');
+  function spy(){
+    var cur=null,secs=document.querySelectorAll('#content section[id]');
+    for(var i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<=window.innerHeight*0.3)cur=secs[i].id;}
+    links.forEach(function(a){
+      var on=a.getAttribute('data-s')===cur;a.classList.toggle('on',on);
+      if(on&&a.parentNode.id==='topnav')a.scrollIntoView({block:'nearest',inline:'center'});
+    });
+  }
+  window.addEventListener('scroll',spy,{passive:true});spy();
 }
 function drawCalib(bt){
   var ctx=document.getElementById('calibChart');if(!ctx||!bt||!bt.calibration)return;
