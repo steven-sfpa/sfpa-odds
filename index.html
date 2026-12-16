@@ -80,7 +80,7 @@
 <div class="wrap">
   <header class="hero">
     <h1>City Championship — Title Odds</h1>
-    <div class="sub" id="season">SFPA Spring 2026</div>
+    <div class="sub" id="season">SFPA Fall 2026</div>
     <div class="updated" id="updated"></div>
   </header>
   <div id="content"><p class="small">Loading the latest numbers…</p></div>
@@ -101,7 +101,7 @@ function render(d){
   var t=d.teams, t3=t.slice(0,3);
   document.getElementById('season').textContent=d.season;
   document.getElementById('updated').innerHTML='Updated <b>'+d.updated+'</b> · 60,000-run double-elimination simulation';
-  document.getElementById('footer').innerHTML='Model: best-lineup Fargo + lineup-adjusted season form (+ a playoff pedigree only where the data supports one); per-game odds capped for pool variance; race-to-9 matches with an 8-8 tiebreaker; 60,000-run double-elimination Monte Carlo. Pool is high-variance — these are probabilities, not predictions. Updates as playoff results post.';
+  document.getElementById('footer').innerHTML='Model: best-lineup Fargo + lineup-adjusted season form (+ a playoff pedigree only where the data supports one); per-game odds capped for pool variance; race-to-9 matches with an 8-8 tiebreaker; 60,000-run double-elimination Monte Carlo. Pool is high-variance — these are probabilities, not predictions. Updates as playoff results post. · <a href="archive/">Past seasons</a>';
   var h="";
 
   /* Each section is built as a string, then assembled in the reading order we want (below). */
@@ -125,7 +125,7 @@ function render(d){
       +'<td class="num">'+pct(x.title)+'</td><td class="num hide-sm">'+pct(x.final)+'</td></tr>';
   }).join('');
   var S_oddsTable='<section id="oddstable"><h2>Every team\'s title odds</h2>'
-   +'<p class="small">The full board — championship probability and how often each team reaches the grand final, across 60,000 simulations. Teams already eliminated sit at 0%.</p>'
+   +'<p class="small">The full board — championship probability and how often each team reaches the grand final, across 60,000 simulations.'+(d.timeseries.length>1?' Teams already eliminated sit at 0%.':' A 0.0% means fewer than about 1 in 2,000 simulated tournaments.')+'</p>'
    +'<table><thead><tr><th>Team</th><th class="num">Title %</th><th class="num hide-sm">Reach grand final</th></tr></thead><tbody>'+oddsRows+'</tbody></table></section>';
 
   /* SPECIAL THURSDAY UPDATE — mid-week bulletin, rendered above Last Round's Results (data/build_special_update.py) */
@@ -303,7 +303,7 @@ function render(d){
   /* PDFs */
   var snaps=d.snapshots||[];
   var sn=snaps.length?'<ul class="snaps">'+snaps.map(function(s,i){return '<li><span><a href="'+encodeURI(s.file)+'">📄 '+s.date+' snapshot</a>'+(i===0?'<span style="font-size:11px;background:'+GREEN+';color:#fff;padding:1px 7px;border-radius:9px;margin-left:6px">LATEST</span>':'')+'</span><a class="dl" href="'+encodeURI(s.file)+'">Open PDF →</a></li>';}).join('')+'</ul>':'<p class="small">A dated PDF snapshot will appear here each time the report updates.</p>';
-  h+='<section id="pdf" style="border-bottom:none"><h2>Printable snapshots</h2><p>Each update saves a permanent dated PDF of the full report.</p>'+sn+'</section>';
+  h+='<section id="pdf" style="border-bottom:none"><h2>Printable snapshots</h2><p>Each update saves a permanent dated PDF of the full report. Earlier seasons, with their final pages and every snapshot, are in the <a href="archive/">past-seasons archive</a>.</p>'+sn+'</section>';
 
   document.getElementById('content').innerHTML=h;
   drawOdds(t); drawTimeseries(d.timeseries); drawCalib(d.backtest);
