@@ -102,6 +102,22 @@
   th.wfcol{background:#E0892B}
   td.up{color:var(--green)} td.down{color:var(--red)}
   @media(max-width:560px){h1{font-size:24px}.hide-sm{display:none}td,th{padding:7px 8px;font-size:13px}}
+  /* Print: nothing may be wider than the page, or the browser shrinks every page to fit it */
+  @page{margin:12mm}
+  @media print{
+    html,body{background:#fff}
+    nav,#side,.jump,.wfnote,.whatif input[type=range]{display:none!important}
+    .wrap{max-width:none;margin:0;padding:0}
+    #bracketSvg,.bracket-scroll{overflow:visible!important}
+    #bracketSvg>div,.bcols{min-width:0!important}
+    #bracketSvg svg{width:100%!important;height:auto!important}
+    .bcol{min-width:0!important}
+    canvas{max-width:100%!important;height:auto!important}
+    .chartbox{width:100%!important}
+    table{box-shadow:none;overflow:visible}
+    tr,.card,.match,svg,canvas{break-inside:avoid}
+    h2,h3{break-after:avoid}
+  }
 </style>
 </head>
 <body>
